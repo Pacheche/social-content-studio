@@ -2,7 +2,7 @@
 name: motion-video-studio
 description: Use when the user wants a video made from code for social media or a website (reels, launch films, ads, explainers, UI animations, kinetic typography, data stories, logo reveals, captions or 3D shots), a reference-led reconstruction, an editable video template or work in OpenMotion. Covers Motion.md, story, spec, motion craft, sound, variants, rendering and frame-by-frame review with Remotion, HyperFrames, OpenMotion, HTML/canvas or three.js. For cutting existing footage use footage-edit-studio. For static posts use social-content-studio.
 metadata:
-  version: "2.12.0"
+  version: "2.13.0"
 ---
 
 # Motion Video Studio
@@ -36,7 +36,10 @@ Writing copy, captions or a post to go with the video: if `social-content-studio
 
 ## Workflow
 
-1. **Brief.** Get what the video must make someone understand or do, where it plays (feed with sound off, landing loop, launch with sound), length, formats, the real assets (product, screenshots, logo, fonts, brand tokens, music) and approved claims. Read the project first; ask only what changes the film. When the prompt is vague ("make a video showing X"), propose **3 to 4 distinct approaches** across format and methodology (e.g., kinetic UI demo in Remotion/HyperFrames, narrated reel synced to voice timestamps, mascot/carrier launch animation, headless 3D/Blender hero, or reusable OpenMotion/json-render template) with one clear recommendation before coding. Ask at most four questions at a time, with concrete options and a recommendation first.
+1. **Guided brief (never guess on a thin prompt).** Get what the video must make someone understand or do, where it plays (Reels/Shorts/TikTok, feed muted, landing loop, launch with sound), length, formats, the real assets (product, screenshots, logo, fonts, brand tokens, music) and approved claims. Read the project first. Whenever key details are missing or the prompt is vague ("make a video showing X"), stop and ask **at most 4 plain-language questions with numbered choices and one (Recommended) option** so even non-technical users get a personalized, engaging film:
+   - Propose **3 to 4 distinct approaches** across format and methodology (e.g., kinetic UI demo in Remotion/HyperFrames, narrated reel synced to voice timestamps, mascot/carrier launch film, headless 3D/Blender hero, or reusable template) and recommend one.
+   - **Proactively suggest audio for every Reel or social video (free options first):** ask if they want (1) free royalty-free music + subtle SFX on visual hits (Openverse/Mixkit/own track, **Recommended** when no voice is planned), (2) voice-over (their own voice note or free local TTS like Kokoro/Chatterbox/VoiceStudio) + ducked free music (**Recommended** for explainers and stories), (3) timed for native Instagram/TikTok audio, or (4) intentionally silent. Never ship a silent Reel without explicit confirmation.
+   - Share a short second-by-second hook + beat outline in plain words before coding so the user can steer it early. Skip waiting only if the user explicitly said "just decide and build it".
 2. **Story.** One thing, one viewer doing one task, one real fact that travels from hook to payoff. For anything over about 15 seconds, write three storylines that are three different films (different device and form), recommend one, and let the user pick unless they said to decide alone.
 3. **Spec.** Fill the spec header and turn every adjective into a number: duration to 0.01 s, size, fps, formats, loop, works muted, palette in hex, type roles, the beat grid, the shots and a `BANNED` list. Text on screen and numbers come only from a closed content deck and a facts file. If an asset or fact is missing, stop and ask; when running unattended, report it instead of faking it.
 4. **Stills gate.** Before building the whole film, show the beat map and three or four stills: the first frame, one feature scene and the strongest moment. People answer pictures faster than questions. Skip the wait only when the user said "just do it"; then still render the stills and check them yourself.
@@ -47,6 +50,7 @@ Writing copy, captions or a post to go with the video: if `social-content-studio
 
 ## Rules that do not bend
 
+- **Never ship a PowerPoint slideshow disguised as a video.** Centered titles fading in and out on flat backgrounds with no visual hook, no pacing and no sound fail on social feeds. Open Frame 0 with an immediate visual hook or tension, change the visual beat every 2 to 4 seconds, transition through an object already on screen instead of flat slide cuts, and land on a real payoff.
 - **Every frame is a function of time.** No CSS transitions or keyframes, no timers, no `Date.now()`, no unseeded random, no state carried between frames, no library running its own clock. If a library has its own clock, drive it from time or rebuild the effect.
 - **Real product, real data.** Show what the product really does, with its real screens, logo and facts. Never redraw a logo, never invent a number, a customer or a quote. A missing screen becomes a labeled gap or a question, not a fake.
 - **One idea per film, one lead per moment.** If two things compete, one waits or goes.
