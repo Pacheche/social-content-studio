@@ -76,6 +76,7 @@ Other useful pieces, only when the film needs them: Motion Canvas (code-first an
 - Name the camera (one eased move per shot, never reversing), one key light, the materials, the post effects, and the timeline in seconds.
 - Prefer procedural geometry or licensed models; generated models need cleanup.
 - 20 s or less for a logo or ad.
+- **Exploded-view reveal.** In one continuous take, show the whole product, move in on one or two functional details and show one action the product performs. Pull back to the opening wide frame, separate the subassemblies and bring them back together for the closing shot. Before the final render, check that parts never intersect during separation and that the entire wide composition fits each delivery aspect ratio. Inspired by [Ann Nguyen's anatomy-reveal-skill](https://github.com/annnguyentt/anatomy-reveal-skill) (MIT).
 
 ### Data story
 
