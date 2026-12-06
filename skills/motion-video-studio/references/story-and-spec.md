@@ -63,6 +63,7 @@ Plan in bars, not seconds, when there is music; for a silent film pick 120 BPM a
 - Frame 0 already shows what the film is about. A change or a question in the first beat.
 - Assume sound is off: the hook must read from the picture and the words on screen.
 - The first two seconds are the densest; the payoff comes before the viewer would swipe.
+- Retention in short-form scripts: skip filler intros and land the first concrete fact or visual proof early (within roughly 10-14 s), explain the core mechanism before giving an example, and close with a specific share/reply CTA (send to someone, comment a keyword, or take one concrete step) instead of a generic sign-off.
 - No evidence from controlled studies backs an exact hook length; treat "first 1-3 s" as practice, not law.
 
 ## Voice-over films

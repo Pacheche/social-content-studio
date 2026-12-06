@@ -94,7 +94,7 @@ One approved story can serve many placements. Build a matrix instead of separate
 
 Judge a hero video on video-level numbers (3-second hold, 15-second hold, average percent watched, click-through on the end card), each tagged with a `video_id`, not on sitewide signups, which are too noisy to move in a test. The thresholds in `social-content-studio`'s measurement reference are starting heuristics to compare against the account's own history.
 
-Keep copy, assets and timings in data; the engine decides how they appear. Validate the inputs before any expensive render: every asset present, fonts load, each CTA fits its component, every claim approved. Cache what does not change (logos, fonts, audio, backgrounds) and re-render only what changed. Store a manifest with the source assets, campaign data, template version and render settings for each export, so a revision never ships with outdated assets. Get one reference film genuinely good before adding formats and hooks: automating a mediocre film only makes more mediocre films.
+Keep copy, assets and timings in data; the engine decides how they appear. Validate the inputs before any expensive render: every asset present, fonts load, each CTA fits its component, every claim approved. Cache what does not change (logos, fonts, audio, backgrounds, and the shared middle segment across hook/CTA combinations so it renders once) and re-render only what changed. Store a manifest with the source assets, campaign data, template version and render settings for each export, so a revision never ships with outdated assets. Get one reference film genuinely good before adding formats and hooks: automating a mediocre film only makes more mediocre films.
 
 ## Before handing over
 

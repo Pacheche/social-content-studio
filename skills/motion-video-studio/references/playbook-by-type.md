@@ -76,10 +76,11 @@ Other useful pieces, only when the film needs them: Motion Canvas (code-first an
 - Counters run 1.2-1.6 s then hold, with tabular figures, and end on the sourced value.
 - Interpolate only sourced data; motion is not permission to invent a series.
 
-### Music-driven or abstract
+### Music-driven or abstract (including beat / hype edits)
 
 - State what is audible when, and map every sound to a visible movement.
-- Beats from analysis of the real track, never typed in.
+- Beats, drops and silences come from analysis of the real track (`beats.json`), never typed in.
+- **Beat edit / hype edit (no narration):** fast music-driven social cut locked to bass hits, drops and brief silences, pairing giant word slams, camera pulse/whip and crisp cutaways with zero voice-over. Great for teasers, product hype or trend-driven Reels/TikTok/X posts.
 
 ### Process, recipe, how-to
 

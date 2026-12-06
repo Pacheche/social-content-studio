@@ -2,7 +2,7 @@
 name: footage-edit-studio
 description: Use when the user has existing footage to edit for social media or YouTube (interviews, podcasts, vlogs, tutorials, talking heads, screen recordings, product demos, live streams and their recordings, video and audio podcasts) and wants a rough cut, silences and filler words removed, retakes cleaned, jump cuts smoothed, b-roll placed, captions, music and ducking, loudness fixed, vertical 9:16 reframing, or a long video cut into short clips. Works with FFmpeg and local transcription; optional DaVinci Resolve. Not for animations made from code (use motion-video-studio).
 metadata:
-  version: "2.14.0"
+  version: "2.15.0"
 ---
 
 # Footage Edit Studio
@@ -36,7 +36,7 @@ Animated titles, lower thirds or overlays built in code: `motion-video-studio`. 
 
 ## Workflow
 
-1. **Brief.** What the edit is for (a 40-minute talk into five clips, a vlog, a tutorial), the platform and format, length, style references or the creator's past videos, what must stay (a joke, a sponsor read, a name), and the music source. Ask only what the footage cannot answer.
+1. **Guided intake (never guess on a thin prompt).** If the user already attached video files, transcribe them first so answers that are already in the footage are not asked again. When key choices are missing, pause and ask **at most 4 plain-language questions with numbered choices and one (Recommended) option** covering: what material exists (full talking-head takes, only a camera hook with the rest built as narration/motion in `motion-video-studio`, raw screen recording, or a finished video to diagnose), the target format (**Yap** talking-head with word-timed text/screenshots/logos popping up around the face without covering it, **Screen + face tutorial**, **Long-to-short clips**, or **POV/meme**), platform and length, and music/CTA. Recompose natively per platform instead of padding with blurry bars unless requested. Skip waiting only if the user gave a complete brief or explicitly said "just decide and edit it".
 2. **Inventory.** Never touch the originals: work on copies, write outputs to a project folder. Probe every file (`seeing-footage.md`): duration, fps (and variable frame rate), color (HDR or log), audio sample rate, rotation, drift between cameras. State what was analyzed before editing ("38 of 40 clips analyzed, 2 unreadable").
 3. **See and hear.** Transcribe with word timestamps, once per source, cached by the audio's hash. Build contact sheets with timecodes, detect shots and, when there is music, beats. Look at the sheets yourself.
 4. **Plan the cut.** For a rough cut: an edit decision list from the transcript (source, in, out, sentence, reason). For clips: candidate moments ranked by the method in `clips-from-long.md`. Show the plan before cutting when the strategy is still open (which story, which clips); skip the stop when the user already approved it.
