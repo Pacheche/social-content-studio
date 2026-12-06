@@ -2,12 +2,27 @@
 name: content-studio
 description: "Use for any content creation request when it is not obvious which skill applies, or when one idea must become several formats: posts, carousels, stories, thumbnails, memes, GIFs, LinkedIn documents, slides, threads, long posts, newsletters, reels, launch videos, explainers, animations, edited footage, clips, podcasts, screen recordings, live streams, AI images, AI video, voice, music. Routes each part to social-content-studio, motion-video-studio, footage-edit-studio or generative-media-studio, and plans a campaign across formats from one story."
 metadata:
-  version: "2.11.0"
+  version: "2.12.0"
 ---
 
 # Content Studio
 
 One package for every kind of content. This skill decides which skill does what, in which order, and keeps one story, one brand and one set of facts across all the pieces.
+
+## What this package can do (at a glance)
+
+If a user asks what this package does or how to use it, explain these five capabilities in plain language:
+- **Plan a multi-format campaign (`content-studio`):** turn one idea and one facts file into a coordinated set of posts, carousels, videos, clips, threads and thumbnails.
+- **Static & text content (`social-content-studio`):** posts, carousels (including evidence-led arcs), stories, thumbnails, memes, GIFs, LinkedIn PDF carousels, slides, threads, newsletters, B2B LinkedIn strategy, competitive teardowns and PNG export QA.
+- **Code-made video & motion (`motion-video-studio`):** launch films, reels, ads, explainers, UI demos, mascot/carrier choreography, kinetic type, data stories, 3D shots, OpenMotion templates, CineCode film planning, parametrized JSON-to-Remotion series, Blender headless 3D, EffectCraft, fframes, RAEA (experimental) and automated video/motion QA.
+- **Real footage editing (`footage-edit-studio`):** rough cuts from word-level transcripts, silence/filler removal, jump-cut smoothing, b-roll, captions, music ducking, loudness, 9:16 reframing, long-to-short clips, podcasts, screen recordings (including OpenScreen) and streams.
+- **AI-generated media (`generative-media-studio`):** AI images, edits, upscaling (including Real-ESRGAN), video clips, avatars, voice-over, cloning (including local VoiceStudio), music, sound effects, stem separation, dubbing and spend/licence ledger tracking.
+
+## When the request is open or vague
+
+If the user gives a broad prompt ("make a video about X", "I want a reel or story for this", "help me promote Y") without specifying format or method, do **not** jump straight into one arbitrary tool. Propose **3 to 4 concrete options** with genuinely different formats, methodologies and production styles, explain what each achieves and what assets it needs, and mark one as **(Recommended)**:
+- Example for a vague video request: (1) code-made kinetic/UI demo (Remotion or HyperFrames, fast iteration from real screens), (2) narrated high-energy reel synced to word-level voice timestamps, (3) real screen recording or talking-head footage edited with captions and zooms (OpenScreen / `footage-edit-studio`), or (4) multi-screen story sequence or evidence-led carousel if static proof fits better.
+- Skip waiting only if the user explicitly said "just decide and build it".
 
 ## Setup
 

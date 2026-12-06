@@ -2,7 +2,7 @@
 name: motion-video-studio
 description: Use when the user wants a video made from code for social media or a website (reels, launch films, ads, explainers, UI animations, kinetic typography, data stories, logo reveals, captions or 3D shots), a reference-led reconstruction, an editable video template or work in OpenMotion. Covers Motion.md, story, spec, motion craft, sound, variants, rendering and frame-by-frame review with Remotion, HyperFrames, OpenMotion, HTML/canvas or three.js. For cutting existing footage use footage-edit-studio. For static posts use social-content-studio.
 metadata:
-  version: "2.11.0"
+  version: "2.12.0"
 ---
 
 # Motion Video Studio
@@ -36,7 +36,7 @@ Writing copy, captions or a post to go with the video: if `social-content-studio
 
 ## Workflow
 
-1. **Brief.** Get what the video must make someone understand or do, where it plays (feed with sound off, landing loop, launch with sound), length, formats, the real assets (product, screenshots, logo, fonts, brand tokens, music) and approved claims. Read the project first; ask only what changes the film. Ask at most four questions at a time, with concrete options and a recommendation first.
+1. **Brief.** Get what the video must make someone understand or do, where it plays (feed with sound off, landing loop, launch with sound), length, formats, the real assets (product, screenshots, logo, fonts, brand tokens, music) and approved claims. Read the project first; ask only what changes the film. When the prompt is vague ("make a video showing X"), propose **3 to 4 distinct approaches** across format and methodology (e.g., kinetic UI demo in Remotion/HyperFrames, narrated reel synced to voice timestamps, mascot/carrier launch animation, headless 3D/Blender hero, or reusable OpenMotion/json-render template) with one clear recommendation before coding. Ask at most four questions at a time, with concrete options and a recommendation first.
 2. **Story.** One thing, one viewer doing one task, one real fact that travels from hook to payoff. For anything over about 15 seconds, write three storylines that are three different films (different device and form), recommend one, and let the user pick unless they said to decide alone.
 3. **Spec.** Fill the spec header and turn every adjective into a number: duration to 0.01 s, size, fps, formats, loop, works muted, palette in hex, type roles, the beat grid, the shots and a `BANNED` list. Text on screen and numbers come only from a closed content deck and a facts file. If an asset or fact is missing, stop and ask; when running unattended, report it instead of faking it.
 4. **Stills gate.** Before building the whole film, show the beat map and three or four stills: the first frame, one feature scene and the strongest moment. People answer pictures faster than questions. Skip the wait only when the user said "just do it"; then still render the stills and check them yourself.

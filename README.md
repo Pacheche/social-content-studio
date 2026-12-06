@@ -91,11 +91,13 @@ Study this reference video and build a reusable branded motion template
 
 The [OpenMotion integration](skills/motion-video-studio/references/openmotion.md) adds reference reconstruction, editable template workflows, 104 recipes and 302 motion specifications. The local OpenMotion runtime is optional.
 
-## Film planning and B2B content
+## Film planning, B2B content and expanded engines
 
-- [Film planning and review](skills/motion-video-studio/references/cinecode.md) applies CineCode's production card, animatic, song-led timing and timecoded review to the Studio's existing engines.
-- [B2B content](skills/social-content-studio/references/b2b-content.md) applies Outbound Skills' editorial angles, evidence-led LinkedIn posts, lead magnets and campaign diagnosis.
-- [Parametrized series](skills/motion-video-studio/references/parametrized-series.md) documents catalog-backed JSON-to-Remotion variant generation (adapted from `json-render`) for repeatable multi-piece series.
+- [Film planning and review](skills/motion-video-studio/references/cinecode.md) applies CineCode's production card, animatic, narrated scene contract, song-led timing and timecoded review to the Studio's existing engines.
+- [B2B content](skills/social-content-studio/references/b2b-content.md) applies Outbound Skills' editorial angles, evidence-led LinkedIn posts, lead magnets and campaign diagnosis; [measurement](skills/social-content-studio/references/measurement.md) adds tool-agnostic competitive teardown rules (`SEEN` vs `INFERRED`).
+- [Parametrized series](skills/motion-video-studio/references/parametrized-series.md) documents catalog-backed JSON-to-Remotion variant generation (`json-render`) for repeatable multi-piece series.
+- [Engines](skills/motion-video-studio/references/engines.md) and [motion craft](skills/motion-video-studio/references/motion-craft.md) cover Remotion, HyperFrames, plain `seek(t)`, three.js, headless Blender 3D, EffectCraft (Rust compositor), fframes (Rust SVG video), RAEA (experimental GPU React engine), OpenDesign, Real-ESRGAN upscaling, mascot/icon carrier choreography, millisecond word-synced reels and score-first motion QA (`freezedetect`).
+- [Screen recordings](skills/footage-edit-studio/references/podcasts-and-recordings.md) includes OpenScreen for transcript-driven product demos; [audio](skills/generative-media-studio/references/audio.md) covers local VoiceStudio with explicit model-weight licence checks.
 
 ## Scripts
 

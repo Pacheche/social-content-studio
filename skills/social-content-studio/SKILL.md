@@ -2,7 +2,7 @@
 name: social-content-studio
 description: "Use when planning, writing, designing, producing, adapting or fixing static and text content for any brand: single posts, carousels, stories or statuses, YouTube thumbnails and covers, memes, GIFs and stickers, LinkedIn document carousels, slides and decks, threads, long posts, LinkedIn articles, newsletters and blog posts, captions, hooks and brand voice. Works from loose ideas, briefs, references or existing pieces and turns them into clear, visually careful, verifiable content. Covers editorial review, art direction, editable sources, export QA and measurement of results. Not for general web development, and it never publishes automatically. For video, reels or motion, use the sibling skills."
 metadata:
-  version: "2.11.0"
+  version: "2.12.0"
 ---
 
 # Social Content Studio
@@ -21,7 +21,7 @@ When a brief calls for a visual reference, the optional library at `motion-video
 
 - Read the project's instructions and assets first. A recent user correction outranks a forwarded brief. Do not turn a one-off correction into a universal prohibition.
 - Analysis request: deliver a diagnosis. Copy request: finish at copy. Production request: reach the reviewed export. Fix request: preserve content and approved decisions outside the change.
-- Take the brief as it comes. Fill gaps from existing context. Ask only what materially changes truth, identity, format, offer or delivery. State minor assumptions explicitly.
+- Take the brief as it comes. Fill gaps from existing context. When the request is vague ("make a post, story or carousel about X"), propose 2 to 3 concrete format and angle options (for example, an evidence-led carousel, a 3-screen story sequence pointing to a post, or a short text/thread with one visual proof) with a recommendation before designing. Ask only what materially changes truth, identity, format, offer or delivery. State minor assumptions explicitly.
 - For each brand, gather identity, official logos, colors, fonts, voice, offer, reader and references as described in [brand profile and contract](references/brand-profile-and-contract.md). Never inherit preferences from another project.
 - Publishing, scheduling, sending messages or connecting accounts needs authorization for that action. Creating local files and reviewing them does not imply it.
 
