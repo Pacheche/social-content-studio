@@ -52,6 +52,7 @@ Default for commercial local work: FLUX.2 klein 4B, Z-Image-Turbo, Qwen-Image-Ed
 
 ## Prompting
 
+- For Nano Banana, start with the action you want the model to take, such as create, remove or replace. In a multi-image edit, identify the base image and state how each additional image changes it. See the [Nano Banana prompting guide](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana).
 - Models with large language encoders (GPT Image, Nano Banana, Qwen-Image, FLUX.2 and 3, Z-Image, Seedream) want a written brief, in this order: subject, action, setting, composition and camera, light, style or medium, text to render, constraints. Keyword soup and weights like `(word:1.3)` are habits from older models.
 - Negative prompts: most of these have no negative field; phrase positively and add a short constraint line ("no extra text, no watermark, no logos"). Distilled turbo and klein variants ignore guidance and negatives.
 - **Text in images:** the exact string in quotes, its placement, font style, color and language. Keep each text element to about six words except on GPT Image 2.x and Ideogram. Proofread every letter. Better still, add real text in layout afterwards (HTML, SVG, Canva) instead of asking the model to draw it.

@@ -57,6 +57,13 @@ Other useful pieces, only when the film needs them: Motion Canvas (code-first an
 - Ground first: a person and a question, then the device enters inside that world.
 - 20-60 s for social, longer for YouTube with voice-over.
 
+### Animated what-if short
+
+- Stage original flat characters in a simple 3D set. Use depth for reveals and give the camera a clear subject in each shot.
+- Open on an unexpected action. Establish why the characters doubt it, jump forward as the consequences grow, then show the result in close-up. Write the last line so the opening plays naturally after it. Verify historical claims and label imagined premises.
+- For a brisk narrated cut, try 200-210 words per minute and groups of one to three caption words around 70% of the way down the frame. Check on a phone with platform controls visible. Slow the read when the audience needs time to follow the idea.
+- [Stickman Story Studio demo](https://theoardley.orderly-oak.workers.dev/r/stickman-whatif-studio/) is a format reference.
+
 ### Kinetic typography
 
 - Exact text in exact order, understandable without audio.

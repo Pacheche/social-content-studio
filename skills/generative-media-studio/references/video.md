@@ -36,6 +36,8 @@ For product clips, fix the objective, format, duration, audience and single mess
 
 Optional paid stock-footage reranking: TwelveLabs needs an account and uploads footage.
 
+For narrative shots, decide what the viewer should notice or feel before writing prompts. Give each camera or lighting change a reason. A push-in can reveal a reaction, while a long lens from farther back can make the space behind the subject feel compressed. Describe one visible acting cue and place the props that matter in the frame. Mark where to cut or hold, then approve storyboard frames for shots where continuity matters. See [OmniAiLab AI Director](https://github.com/tomatoparkdao/omniailab-ai-director) (MIT) for more on shot planning.
+
 Skeleton: `[shot size and lens] [subject with fixed identifying traits] [one action] [setting and light] [camera move] [style and grade] [audio: dialogue in quotes with the speaker, effects, ambience]`.
 
 - One action and one camera move per clip. Vocabulary: static, push-in, pull-out, pan, tilt, tracking, orbit, crane, handheld, FPV, whip pan, rack focus; eye-level, low, high, over-the-shoulder; extreme close-up, close-up, medium, wide.
@@ -43,6 +45,7 @@ Skeleton: `[shot size and lens] [subject with fixed identifying traits] [one act
 - Dialogue: one short sentence per 4-6 s, the voice type stated; "no music" if music comes in post. Subtitles are added separately: text burned in by video models is unreliable.
 - Positive phrasing plus a short "avoid" line for closed models; real negative prompts work locally on Wan and LTX.
 - Avoid morphing: simple backgrounds, no hands handling small objects, no crowds or crossing limbs, no on-screen text, the same lens and light words in every prompt.
+- For Veo 3.1, supply approved start and end images when a shot must land on a specific frame. For several beats in one clip, try time ranges per action and check the result against the edit. See the [Veo 3.1 prompting guide](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1).
 
 ## Keeping a character consistent (cheapest first)
 
