@@ -24,6 +24,9 @@ All three paths work the same way underneath: a real browser opens the compositi
 - **Companion skills** that pair with any engine when installed: LottieFiles `motion-design-skill` (timing, easing, choreography; MIT), GreenSock `gsap-skills` (official GSAP usage; MIT) and `hyperframes-motion-reel-skill` (reels cut to the music at 60 fps; MIT). Read their code before installing; the determinism contract above still wins.
 - **Blender**: hero-quality 3D, pre-rendered as a clip.
 - **Manim**: math and algorithm explainers.
+- **EffectCraft** (`storytold/effectcraft`, Apache-2.0 / MIT, pure Rust, macOS/Windows/Linux/browser): open-source motion-graphics and VFX compositor (layers, keyframes, 308 effects, expressions, 3D cameras/lights, render queue) when a project needs heavy compositing beyond browser engines.
+- **OpenDesign** (`nexu-io/open-design`, Apache-2.0, local-first): optional collaborative AI design workspace for iterating motion, prototypes and feedback on one shared design system.
+- **Notable open patterns (check licences before reusing code):** *Huashu Motion* (MIT) adds a browser point-at-the-frame feedback loop (click one element/frame to change only that part) plus composed music for launch films; *OneTake* and *Anything2Explainer* (both **PolyForm Noncommercial** — do not use upstream code commercially without a licence) contribute two transferable patterns: a single continuous camera take where each beat grows out of the previous one with boundary-continuity checks, and a dark-canvas narrated explainer with a chapter progress bar and local TTS (e.g. Kokoro) in Remotion.
 
 ## A plain seek(t) renderer
 

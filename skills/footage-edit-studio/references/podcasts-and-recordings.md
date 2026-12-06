@@ -30,3 +30,4 @@ For dashboard recordings, use KPI text at least 72 px at capture size and reload
 - **Output:** 1080p60 at about 6-9 Mb/s, keyframe every 2 s, AAC 128-160 kb/s; check the platform's own limits.
 - **From the recording (VOD) to clips:** transcribe, find highlights (chat spikes, audio peaks, ranked moments as in `clips-from-long.md`), cut, reframe to 9:16 (a face crop, or the screen and the face split), caption.
 - **Pitfalls:** leaked secrets on screen, audio and video drifting apart, music muted later by Content ID.
+- **Open-source screen-demo option:** [OpenScreen](https://github.com/getopenscreen/openscreen) (desktop app for macOS, Windows and Linux, with optional `openscreen-demo` skill) records screens, cuts video by deleting transcript lines, applies one-click restyling and adds click-driven zooms for product walkthroughs.

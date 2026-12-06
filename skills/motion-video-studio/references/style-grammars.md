@@ -20,3 +20,7 @@ When you brief a film or a sub-agent, use five lines: Style (a grammar below), O
 ## Review against a rubric
 
 Before the final render, write 5-8 pass/fail lines for the chosen grammar ("accent appears on one element per shot", "no two moves share a curve"). A second pass by a different model or person grades the stills against that list and returns ranked findings. It is a guide for the fix list, not permission to publish.
+
+## Reusable `STYLE.md`
+
+When a brand or series repeats one film look across multiple pieces, store its palette, type roles, motion curves, transitions and `BANNED` list in a project-local `STYLE.md` so later films inherit the exact grammar without re-describing it (a pattern popularized by `lemomo-ai/lemo-opuscar`'s 99-style catalog; always check per-style licences if inspecting external catalogs).
