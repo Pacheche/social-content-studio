@@ -1,6 +1,6 @@
 # Parametrized series with a component catalog
 
-Use when producing a repeatable family of pieces that share the same approved brand blocks and differ mainly in copy, screenshots, data or aspect ratios — for example, a batch of product demos, feature announcements or localized campaign variants rendered through Remotion.
+Use when producing a repeatable family of pieces that share the same approved brand blocks and differ mainly in copy, screenshots, data or aspect ratios, such as a batch of product demos, feature announcements or localized campaign variants rendered through Remotion.
 
 For a single piece or a one-off campaign, stay with HTML/CSS to PNG (`social-content-studio`) or the direct video engine (`references/engines.md`). Building and maintaining a catalog only pays off when multiple pieces reuse it.
 
