@@ -57,11 +57,13 @@ Skeleton: `[shot size and lens] [subject with fixed identifying traits] [one act
 
 ## Multi-shot sequence
 
-1. Shot list: id, duration, size, action, camera, dialogue, anchor image.
+For a planning-only brief, deliver the script, a sketch or text storyboard, and one prompt per shot without running a generator. If the brief includes a render, review these before the first paid generation.
+
+1. Shot list: id, duration, size, action, camera, dialogue, anchor image. If the sequence exceeds the model's clip limit, split it at story beats into separately prompted clips.
 2. Approve the anchors. Generate every shot at a cheap tier and 720p; re-render only approved shots at the final tier.
 3. Trim 3-6 frames at each end: the edges of generated clips are the worst frames.
-4. Assemble in `footage-edit-studio` or `motion-video-studio`: hard cuts over dissolves, matched frame rate and size before joining, one color treatment, loudness at -14 LUFS.
-5. Upscale or interpolate once, at the end.
+4. Match frame rate and size before joining. Use FFmpeg for a simple assembly or hand the edit to `footage-edit-studio` or `motion-video-studio`. Prefer hard cuts, keep a consistent grade and target -14 LUFS.
+5. Upscale or interpolate once, at the end. Extract frames from the final export on both sides of each join. Check the face, wardrobe, props and setting against the storyboard, then play through the joins to catch motion and sound jumps.
 
 ## Avatars, lip-sync, dubbing
 

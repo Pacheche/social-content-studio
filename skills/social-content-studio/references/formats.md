@@ -12,10 +12,12 @@ The default production path is the same as for carousels: HTML/CSS at the exact 
 - **Production:** cutouts with BiRefNet or rembg (or Canva's background removal); generated backgrounds only through `generative-media-studio`, never a generated real person; text set in HTML, not drawn by an image model.
 - **QA:** view it at 168x94 and 100x56 and in grayscale; under 2 MB; spell-checked; next to three thumbnails of similar videos. A thumbnail the video does not pay off hurts retention.
 
+For a photo cover series, use an authorized image and preserve recognizable features when editing it. Approve one cover and reuse its font, palette and title position. Leave space for the title in each crop, set it in the editable layout and compare labels and names on the export with the approved copy.
+
 ## Memes, reaction images, GIFs, stickers
 
 - **Static meme:** 1080x1080 or 1080x1350. A known template and one tight, specific punchline of about 12 words or fewer, timely. A brand meme owns a joke from its niche; no punching down, no film or TV stills or celebrity faces without rights.
-- **Reaction GIF:** a 1-3 s seamless loop, 360-480 px wide, 12-15 fps, subject centered. Prefer a short looping MP4 or WebM where the platform takes it: 5-10 times smaller than GIF. Platforms convert or cap GIFs (some at about 8-15 MB): check.
+- **Reaction GIF:** a 1-3 s loop with no visible jump, 360-480 px wide, 12-15 fps, subject centered. Prefer a short looping MP4 or WebM where the platform takes it: 5-10 times smaller than GIF. Platforms convert or cap GIFs (some at about 8-15 MB): check.
 - **GIF from video, two-pass palette:**
 
 ```bash

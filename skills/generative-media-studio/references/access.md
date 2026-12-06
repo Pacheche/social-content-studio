@@ -5,6 +5,7 @@ Any route works as long as it is authorized, affordable and returns the asset wi
 ## Check what is available first
 
 - Never paste API keys into design or editing tool chats. Use the configured secret environment.
+- Never forward browser cookies or session credentials to an unofficial generation API. If the vendor offers no documented API for the task, use its own app or choose a model with a documented API.
 - Keys present in the environment (names only, never values): `OPENAI_API_KEY`, `GEMINI_API_KEY` or `GOOGLE_API_KEY`, `FAL_KEY`, `REPLICATE_API_TOKEN`, `OPENROUTER_API_KEY`, `HF_TOKEN`, `ELEVENLABS_API_KEY`, `RUNWAY_API_KEY`, and others the project uses.
 - MCP connectors in the session (Canva, Hugging Face, Gamma and the like): use them through their tools, within their permissions.
 - Local hardware: GPU and VRAM (`nvidia-smi`), Apple Silicon, free disk; an installed ComfyUI.
