@@ -21,7 +21,7 @@ All three paths work the same way underneath: a real browser opens the compositi
 - **three.js**: 3D inside any of the above.
 - **Static design that must animate**: a Figma frame or screenshot rebuilt as an exact HTML replica that acts out what it shows, captured deterministically with Playwright's fake clock and encoded with FFmpeg. The `design-to-motion` skill follows this method (MIT, Markdown only). For a website, animate only the visual sections and keep text as real HTML; for a showcase, export MP4 or GIF. It does not suit product interaction motion such as hover, menus or toasts.
 - **cinetic** (an agent skill for short launch films, landing loops and logo stings with Remotion or HyperFrames, MIT): a large technique list plus a linter and audits. Its own numbers put a film at roughly 95 minutes and 600k tokens, about three times the same job without it, so use it as a technique list for one short film, not as a default. Its docs target macOS and Linux; on Windows use WSL.
-- **Companion skills** that pair with any engine when installed: LottieFiles `motion-design-skill` (timing, easing, choreography; MIT), GreenSock `gsap-skills` (official GSAP usage; MIT) and `hyperframes-motion-reel-skill` (reels cut to the music at 60 fps; MIT). Read their code before installing; the determinism contract above still wins.
+- **Companion skills** that pair with any engine when installed: LottieFiles `motion-design-skill` (timing, easing, choreography; MIT), GreenSock `gsap-skills` (official GSAP usage; MIT), `hyperframes-motion-reel-skill` (reels cut to the music at 60 fps; MIT), and `iart-ai/motion-skills` (MIT, 56 skills in 19 installable packs for Remotion and Manim covering kinetic typography, data-viz, explainers, TikTok/Reels and WebGL). For discovering extra video skills, `zhuyansen/awesome-claude-video-skills` indexes repos with `SAFE`/`CAUTION` security grades (always check the grade and read the code before installing; the determinism contract above still wins).
 - **Blender**: hero-quality 3D, pre-rendered as a clip.
 - **Manim**: math and algorithm explainers.
 - **EffectCraft** (`storytold/effectcraft`, Apache-2.0 / MIT, pure Rust, macOS/Windows/Linux/browser): open-source motion-graphics and VFX compositor (layers, keyframes, 308 effects, expressions, 3D cameras/lights, render queue) when a project needs heavy compositing beyond browser engines.
@@ -79,6 +79,7 @@ Then decode frame 0 and check the background is within ±2 of the brand value. F
 
 ## three.js
 
+- Optional up-to-date reference pack: `CloudAI-X/threejs-skills` (MIT, 13 skills covering modern Three.js scenes, lighting, shaders, glTF loading and performance) to avoid outdated Three.js APIs.
 - Drive every rotation, position and camera from `t`. In React Three Fiber inside Remotion, `useFrame` is forbidden.
 - Name the camera move (one eased move per shot, never reversing), one key light (and a rim light if needed), the materials (PBR, or toon with a 3-4 band ramp plus an edge outline), post effects (depth of field, bloom kept subtle).
 - Many repeated objects: `InstancedMesh`.

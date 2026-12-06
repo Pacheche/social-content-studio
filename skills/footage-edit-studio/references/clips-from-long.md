@@ -56,3 +56,9 @@ When the user wants a short from a topic with no footage:
 6. Captions from the TTS word timings; music at about 0.2 of the voice level.
 
 Handle API rate limits (429 with `Retry-After`) and empty results without crashing; never ship a video shorter than its audio.
+
+## Optional companion tools
+
+- **`kajisho5/ffmpeg-skill`** (MIT, macOS/Windows/Linux): local toolkit with 41 FFmpeg tools, a machine-readable contract and an MCP server (no cloud, no API keys) for cuts, captions, reframing, loudness and platform exports.
+- **`AgriciDaniel/claude-shorts`** (MIT, macOS/Linux; WSL 2 on Windows): interactive longform-to-vertical pipeline with AI segment scoring, audio-aware boundary snapping, cursor tracking on screen recordings and Remotion-rendered animated captions.
+- **`kurbaitaev/ghost-editor`** (MIT, Apple silicon M1+, built on HyperFrames): turns raw talking-head takes (pauses and retakes) into finished vertical reels across 19 style presets, with face-safe captions, b-roll/SFX/music and style-matching from a reference reel.

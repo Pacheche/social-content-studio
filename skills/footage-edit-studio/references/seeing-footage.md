@@ -4,6 +4,10 @@ The agent edits what it can measure and look at. Build that evidence first, keep
 
 When shooting for an SDR delivery, request SDR or Normal capture mode to avoid an extra HDR conversion.
 
+## Acquire owned footage (optional)
+
+When the source lives on YouTube or another platform (only for your own uploads or clips with explicit permission from the rights holder), `yt-dlp` (`yt-dlp/yt-dlp`, Unlicense, macOS/Windows/Linux) pulls video up to the target resolution, audio-only tracks, thumbnails and existing subtitles into a local project folder before probing and transcription.
+
 ## Probe every file
 
 ```bash
