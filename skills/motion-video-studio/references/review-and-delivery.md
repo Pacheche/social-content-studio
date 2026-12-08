@@ -78,7 +78,9 @@ Close every round with `REVIEW.md` in the film folder: the creative calls, the s
 
 After encoding: `ffprobe` duration equals the composition's duration, frame 0's background decodes to the brand color within ±2, the last frame matches the first for loops, and the audio is measured again on the final file.
 
-Keep every version in `out/<film>/v1`, `v2`; send files with two lines on what changed; report durations, sizes and the checks that ran. Delete heavy masters and intermediates once finals are verified.
+Keep every version in `out/<film>/v1`, `v2`; send files with two lines on what changed; report durations, sizes and the checks that ran. Once finals are verified, delete heavy masters and intermediates that the handoff does not need.
+
+For an editable handoff, render a clean picture master with the procedural motion baked in. Make shot clips from its time ranges and use the same timing data to rebuild captions, music and effects on separate tracks. Open a short draft in the recipient's exact editor version and check media relinking, caption edits and shot retiming before exporting the full project. Inspired by [video-shotcraft (Apache-2.0)](https://github.com/Vincentwei1021/video-shotcraft/blob/4f563b92a0faa6d401ed67249c369609cc304c60/LICENSE).
 
 ## Platform specs
 

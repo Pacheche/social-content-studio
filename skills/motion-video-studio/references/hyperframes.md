@@ -34,6 +34,8 @@ Skills: `npx skills add heygen-com/hyperframes --full-depth` installs an entry s
 
 Write intent as data: a `<name>.motion.json` next to the composition holds assertions that `check` runs on the seeked timeline, reported as errors: `appearsBy` (selector visible by a second), `before` (a settles before b), `staysInFrame` (box stays inside the canvas) and `keepsMoving` (no frozen stretch inside a scene). `keyframes --shot motion.png --selector '#id'` plots a path and nine samples of an element over time (`--angle` for 3D, `--ghost` for canvas). To match a reference film, `snapshot --at <t1,t2> --against ref.mp4` gives a side-by-side sheet at the same timestamps.
 
+For a graphic cued by speech, record the phrase, which occurrence to use, and any intended lead or lag. After each recut, find the cue in the transcript with updated word times and compare it with the graphic's actual entrance on the assembled timeline. Flag any missing cue or timing error beyond the agreed tolerance. Adapted from [herk-edit-kit](https://github.com/nateherkai/herk-edit-kit/tree/10511e5af86fc47756ea89803b397422e2d89284) (MIT with additional pipeline-use permission, third-party assets under their own terms).
+
 ## Porting from Remotion
 
 Its own port tool refuses components with React state and effects; those stay in Remotion. Add `* { box-sizing: border-box }` to the root style.

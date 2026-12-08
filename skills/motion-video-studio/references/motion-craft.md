@@ -113,6 +113,8 @@ Transitions with a cause, with starting values:
 | Hard cut on the beat | match background and accent across the cut |
 | Ordered-dither reveal | a 4x4 Bayer threshold matrix swept in one direction as a mask, progress 0 to 1; a lo-fi hardware look, only when the brand is retro |
 
+On one world canvas, start revealing the next subject as the camera approaches so it reads by the time the narration reaches it. Watch the whole move at the chosen zoom and check that the other subjects stay out of frame until their cues. Original guidance inspired by [video-talkcraft (PolyForm-Noncommercial-1.0.0)](https://github.com/Vincentwei1021/video-talkcraft/blob/da3b4d28ec6d4ee430001a0927785e21dd415252/LICENSE).
+
 A small blur (2-10 px) hides a crossfade seam. Never enter from `scale(0)`: start at 0.9-0.97 with opacity 0.
 
 ## Animating product UI

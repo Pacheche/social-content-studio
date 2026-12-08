@@ -22,6 +22,7 @@ The numbers below come from measured professional launch films (a small, hand-pi
 ## Music edit
 
 - Detect tempo and downbeats from the real file (for example librosa, or an engine's `beats` command); accept the grid only if beats line up within about 10 ms, and check the downbeat against the first note or a section entrance, because trackers lag attacks by 20-50 ms and often miss the downbeat by half a bar.
+- Fit the beat interval and grid offset to the observed beat times. Listen for drum attacks when comparing half-time and double-time grids, and confirm the downbeat. If the grid slips farther from the beats as the track plays, check for tempo changes and fit each section separately. Inspired by [video-shotcraft (Apache-2.0)](https://github.com/Vincentwei1021/video-shotcraft/blob/4f563b92a0faa6d401ed67249c369609cc304c60/LICENSE).
 - Cut on bar lines, back to back, with about 5 ms fades at each splice, so the grid runs through the joins. Splice between matching chords. Put the drop's downbeat on the hero frame and the final chord on the logo. Cut slow intros.
 - Stretch only if tempo is off by more than about 0.2%, and never more than about 6%.
 - Map the song to the story: hello on a sparse bar, first punchlines where the drums enter, busy features on the full groove, the strong moment on the drop, the last punchline on a big hit, the headline where the bass drops out, the ending on the ring-out.
@@ -139,5 +140,6 @@ With the mixed film, hand over the effects alone as a WAV stem that starts at 00
 - Every cue covered, every class sounded consistently, no machine-gun (the same sample four or more times with no variation).
 - Effects against words: where an effect lands on speech, check that the consonants still read. If an effect covers a word, lower that cue or change its timbre; do not raise the whole voice to beat it.
 - Listen first to the opening seconds, the fastest transitions, every effect over a word and the ending. Re-check sync of the main cues on the encoded file, not only on the mix.
+- If several accents in the final MP4 are early or late by the same amount, compare source waveforms with decoded audio around two or three distinct hits. Measure any shared output shift separately from the time to each sample's onset and rounding to the nearest video frame. Recheck the encoded file after the fix. Inspired by [video-shotcraft (Apache-2.0)](https://github.com/Vincentwei1021/video-shotcraft/blob/4f563b92a0faa6d401ed67249c369609cc304c60/LICENSE).
 - Judge in context against the music and on small speakers, never solo only: headphones and a phone speaker when a person can listen. After each change, re-render and re-run every check, and compare with the previous results so nothing that passed now fails.
 - When several fixes conflict (a louder body and a softer 2-6 kHz), one editor merges them.

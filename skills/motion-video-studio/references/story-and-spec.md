@@ -73,6 +73,7 @@ Plan in bars, not seconds, when there is music; for a silent film pick 120 BPM a
 - The picture shows what the voice says at that moment, because nobody reads one thing while hearing another. Outside captions, keep about 4 words or fewer on screen, and never large text that repeats the voice or the captions: it is the same information a third time. For each spoken section ask how to make the idea visual instead of writing it big.
 - Talking-head reel: animation on top and the speaker below as the default layout, full screen only for sections that earn it.
 - **High-energy narrated reels (two-pass reference + millisecond sync):** when dissecting a fast reference reel, run a macro pass first (scenes, palette, transitions) and then a frame-by-frame pass to measure exact entry timings (e.g., how many frames a word or number takes to land). Generate voice-over with word-level millisecond timestamps (ElevenLabs or local Whisper alignment) so numbers, charts and visual hits fire on the exact spoken word. For fast-paced reels, optionally enforce tighter QA pacing bounds in the spec (such as shorter max visual hold, around 0.6 s, and denser audio-event cadence), tuned to the piece's energy rather than applied blindly to calm explainers.
+- Tie each key visual accent to a word in the final voice-over. If the word repeats, record the line and which occurrence to use. Listen to any doubtful match, check the affected cues again after a recut, and leave enough time to read the reveal before the shot transitions out. Original guidance inspired by [video-talkcraft (PolyForm-Noncommercial-1.0.0)](https://github.com/Vincentwei1021/video-talkcraft/blob/da3b4d28ec6d4ee430001a0927785e21dd415252/LICENSE). Commercial use of the toolkit requires the author's permission.
 - **Score-first direction and motion QA (code-made films):** keep one single `timing.json` or score as the clock driving every movement, cut and sound hit (with audio hits landing ~1 frame after their visual trigger when needed for perception). Set and measure a minimum pixel width for the main subject on each main shot (e.g., at least 170 px wide at 1080p) so it stays readable on phones. Design out layer collisions architecturally (place background motion on a plane behind the subject), keep every word fully in frame or fully out, and for loops render frames `0` to `N-1` so frame `N-1` flows into frame `0` in pose, velocity, camera and light. Always run `freezedetect` on a 30 fps draft (stills alone can pass a frozen video) and prefer a fresh-context reviewer who did not build the film.
 
 ## Spec header
@@ -89,10 +90,14 @@ LOOK      palette in hex (3 colors + 1 accent), type roles (family, weight, size
 OBJECTS   real assets used, with paths; facts file
 MOTION    curves by role, durations, springs, what never moves
 SHOTS     one line per shot: what is understood, lead element, transition in
+          for shots that depend on motion, name the visible action and the asset or renderer
+          that can produce it
 SOUND     music source and licence, effects plan, voice, loudness target
 BANNED    the defaults this film must not use (grows after each render)
 QA        what will be checked and how
 ```
+
+Test the hardest action in the animatic. If an essential action is still unproven, flag the shot and get approval for any proposed brief change before rendering the full cut. Original guidance inspired by [OpenMontage (AGPL-3.0)](https://github.com/OpenMontageInc/OpenMontage/blob/ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745/LICENSE).
 
 ## Adjectives become numbers
 

@@ -54,12 +54,14 @@ Other useful pieces, only when the film needs them: Motion Canvas (code-first an
 - A curiosity hook, one counter-intuitive point, a real analogy, real numbers with honest uncertainty, the audience level stated.
 - Simulate the real process ("the random walk is an actual random walk") rather than drawing it.
 - One strong formal idea per scene; three ideas at most for a social cut; captions taken from the source text.
+- When a finding comes from a document, show the relevant excerpt beside it. Highlight the supporting line as the finding appears and hold both long enough to read at delivery size. Inspired by [video-shotcraft (Apache-2.0)](https://github.com/Vincentwei1021/video-shotcraft/blob/4f563b92a0faa6d401ed67249c369609cc304c60/LICENSE).
 - Ground first: a person and a question, then the device enters inside that world.
 - 20-60 s for social, longer for YouTube with voice-over.
 
 ### Animated what-if short
 
 - Stage original flat characters in a simple 3D set. Use depth for reveals and give the camera a clear subject in each shot.
+- In three.js and Remotion, put each original 2D character on an upright plane facing the camera. Light it with the scene and add a contact shadow at its feet. Keep the drawn outline on the plane, and outline the set geometry in a separate pass before depth of field. Adapted from [claude-animated-shorts](https://github.com/mromidev/claude-animated-shorts/blob/e3b817b6afc6cd413466d43f11ba31209e034bbf/README.md#license) (MIT for code and docs, reference frames for study only).
 - Open on an unexpected action. Establish why the characters doubt it, jump forward as the consequences grow, then show the result in close-up. Write the last line so the opening plays naturally after it. Verify historical claims and label imagined premises.
 - For a brisk narrated cut, try 200-210 words per minute and groups of one to three caption words around 70% of the way down the frame. Check on a phone with platform controls visible. Slow the read when the audience needs time to follow the idea.
 - [Stickman Story Studio demo](https://theoardley.orderly-oak.workers.dev/r/stickman-whatif-studio/) is a format reference.
