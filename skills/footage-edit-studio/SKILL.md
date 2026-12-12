@@ -2,7 +2,7 @@
 name: footage-edit-studio
 description: Use when the user has existing footage to edit for social media or YouTube (interviews, podcasts, vlogs, tutorials, talking heads, screen recordings, product demos, live streams and their recordings, video and audio podcasts) and wants a rough cut, silences and filler words removed, retakes cleaned, jump cuts smoothed, b-roll placed, captions, music and ducking, loudness fixed, vertical 9:16 reframing, or a long video cut into short clips. Works with FFmpeg and local transcription; optional DaVinci Resolve. Not for animations made from code (use motion-video-studio).
 metadata:
-  version: "2.21.0"
+  version: "2.22.0"
 ---
 
 # Footage Edit Studio
@@ -23,6 +23,7 @@ For presenter-led edits, montage, multicam, bilingual captions or inserts, consu
 
 | Need | Read |
 |---|---|
+| OBS capture, LosslessCut selects and WhisperX alignment | `references/capture-to-captions.md` |
 | Probe, transcribe, sample frames, find shots and beats | `references/seeing-footage.md` |
 | Rough cut, silences, fillers, retakes, jump cuts, b-roll, rhythm | `references/cutting.md` |
 | Long video to short clips, hooks, vertical reframing | `references/clips-from-long.md` |

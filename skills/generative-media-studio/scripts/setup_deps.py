@@ -69,6 +69,7 @@ DEPS: dict[str, Dep] = {d.name: d for d in [
         managers={"winget": ["ImageOptim.gifski"], "choco": ["gifski"], "scoop": ["gifski"], "brew": ["gifski"], "pacman": ["gifski"]}, size="~5 MB"),
     Dep("demucs", "separate voice, music and effects", module="demucs", pip="demucs", size="~2 GB with PyTorch"),
     Dep("rembg", "local background removal", module="rembg", pip="rembg[cpu]", size="~300 MB with the model"),
+    Dep("librosa", "music beat cues for motion", module="librosa", pip="librosa", size="varies with scientific dependencies"),
     Dep("opencv", "frame-level checks on renders (loop seams, frozen scenes)", module="cv2",
         pip="opencv-python-headless", size="~60 MB"),
     Dep("blender", "3D shots rendered from scripts", bins=["blender"],
@@ -80,7 +81,7 @@ DEPS: dict[str, Dep] = {d.name: d for d in [
 SKILLS: dict[str, dict[str, list[str]]] = {
     "content-studio": {"required": [], "optional": []},
     "social-content-studio": {"required": ["pillow", "playwright", "poppler"], "optional": ["ffmpeg", "gifski"]},
-    "motion-video-studio": {"required": ["ffmpeg", "node"], "optional": ["playwright", "opencv", "blender", "gifski", "yt-dlp"]},
+    "motion-video-studio": {"required": ["ffmpeg", "node"], "optional": ["playwright", "opencv", "blender", "gifski", "yt-dlp", "librosa"]},
     "footage-edit-studio": {"required": ["ffmpeg", "faster-whisper"], "optional": ["node", "demucs", "opencv", "yt-dlp"]},
     "generative-media-studio": {"required": ["ffmpeg"], "optional": ["rembg", "demucs", "faster-whisper"]},
 }

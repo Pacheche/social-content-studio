@@ -2,7 +2,7 @@
 name: social-content-studio
 description: "Use when planning, writing, designing, producing, adapting or fixing static and text content for any brand: single posts, carousels, stories or statuses, YouTube thumbnails and covers, memes, GIFs and stickers, LinkedIn document carousels, slides and decks, threads, long posts, LinkedIn articles, newsletters and blog posts, captions, hooks and brand voice. Works from loose ideas, briefs, references or existing pieces and turns them into clear, visually careful, verifiable content. Covers editorial review, art direction, editable sources, export QA and measurement of results. Not for general web development, and it never publishes automatically. For video, reels or motion, use the sibling skills."
 metadata:
-  version: "2.21.0"
+  version: "2.22.0"
 ---
 
 # Social Content Studio
@@ -24,6 +24,8 @@ When a brief calls for a visual reference, the optional library at `motion-video
 - Take the brief as it comes. Fill gaps from existing context. Whenever key details are missing (audience, goal, real proof/assets, platform, CTA) or the prompt is vague ("make a post, story or carousel about X"), stop and ask **at most 4 plain-language questions with numbered choices and one (Recommended) option**, and propose 2 to 3 concrete format and angle options (for example, an evidence-led carousel, a 3-screen story sequence pointing to a post, or a short text/thread with one visual proof) before designing. Skip waiting only if the user explicitly said "just decide and build it". State minor assumptions explicitly.
 - For each brand, gather identity, official logos, colors, fonts, voice, offer, reader and references as described in [brand profile and contract](references/brand-profile-and-contract.md). Never inherit preferences from another project.
 - Publishing, scheduling, sending messages or connecting accounts needs authorization for that action. Creating local files and reviewing them does not imply it.
+
+For cross-network adaptations and unfamiliar placements, open `references/channel-variants.md` before choosing layouts.
 
 ## Gate A: resolve the content
 

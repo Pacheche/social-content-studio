@@ -2,7 +2,7 @@
 name: content-studio
 description: "Use for any content creation request when it is not obvious which skill applies, or when one idea must become several formats: posts, carousels, stories, thumbnails, memes, GIFs, LinkedIn documents, slides, threads, long posts, newsletters, reels, launch videos, explainers, animations, edited footage, clips, podcasts, screen recordings, live streams, AI images, AI video, voice, music. Routes each part to social-content-studio, motion-video-studio, footage-edit-studio or generative-media-studio, and plans a campaign across formats from one story."
 metadata:
-  version: "2.21.0"
+  version: "2.22.0"
 ---
 
 # Content Studio
@@ -53,7 +53,11 @@ This skill needs no tools. Each skill it routes to runs its own `scripts/setup_d
 
 When a piece needs two skills, the one that owns the final deliverable leads, and the others supply assets: a launch film is `motion-video-studio` with a voice-over and generated b-roll from `generative-media-studio`; a carousel with a generated product scene is `social-content-studio` with one image from `generative-media-studio`.
 
+For a scripted 3D or audio-led sequence, start with `motion-video-studio/references/shot-tools.md`. Route generated plates and speech to `generative-media-studio` and recordings to `footage-edit-studio`. Keep one locked edit clock across handoffs.
+
 ## One idea, many formats
+
+For multiple destinations use `social-content-studio/references/channel-variants.md` when installed. Define the opening, proof, action and preview check separately for each placement.
 
 For a campaign or a launch, plan the set before producing any piece:
 

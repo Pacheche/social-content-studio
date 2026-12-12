@@ -99,6 +99,12 @@ The [OpenMotion integration](skills/motion-video-studio/references/openmotion.md
 - [Engines](skills/motion-video-studio/references/engines.md) and [motion craft](skills/motion-video-studio/references/motion-craft.md) cover Remotion, HyperFrames, plain `seek(t)`, three.js, headless Blender 3D, EffectCraft (Rust compositor), fframes (Rust SVG video), RAEA (experimental GPU React engine), OpenDesign, Real-ESRGAN upscaling, mascot/icon carrier choreography, millisecond word-synced reels and score-first motion QA (`freezedetect`).
 - [Screen recordings](skills/footage-edit-studio/references/podcasts-and-recordings.md) includes OpenScreen for transcript-driven product demos; [audio](skills/generative-media-studio/references/audio.md) covers local VoiceStudio with explicit model-weight licence checks.
 
+## From a script to platform variants
+
+Start with [shot planning and rendering](skills/motion-video-studio/references/shot-tools.md). Add [generated plates or narration](skills/generative-media-studio/references/plates-and-speech.md) and [capture or word alignment](skills/footage-edit-studio/references/capture-to-captions.md) only when needed. These guides cover the [20 linked projects](https://x.com/Venomz0_/status/2131485539110973569). External applications, services and models remain optional and subject to their own terms.
+
+Run `python skills/motion-video-studio/scripts/cue_sheet.py --fps 30 --whisperx aligned.json --music music.wav --out cues.json` to map speech and music to the same timeline. Music analysis uses optional librosa. For text, static and video delivery, use the [placement guide](skills/social-content-studio/references/channel-variants.md) to adapt the opening, layout, captions and action.
+
 ## Scripts
 
 | Script | Needs | Does |
