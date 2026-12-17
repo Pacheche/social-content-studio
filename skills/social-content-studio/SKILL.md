@@ -2,7 +2,7 @@
 name: social-content-studio
 description: "Use when planning, writing, designing, producing, adapting or fixing static and text content for any brand: single posts, carousels, stories or statuses, YouTube thumbnails and covers, memes, GIFs and stickers, LinkedIn document carousels, slides and decks, threads, long posts, LinkedIn articles, newsletters and blog posts, captions, hooks and brand voice. Works from loose ideas, briefs, references or existing pieces and turns them into clear, visually careful, verifiable content. Covers editorial review, art direction, editable sources, export QA and measurement of results. Not for general web development, and it never publishes automatically. For video, reels or motion, use the sibling skills."
 metadata:
-  version: "2.22.0"
+  version: "2.23.0"
 ---
 
 # Social Content Studio
@@ -76,6 +76,8 @@ It needs Python 3 and Pillow. Use the runtime available in the environment. If i
 Fix known defects and review every affected file again. The hash ties the review to one version: a shared change invalidates the earlier evidence for the affected files. Do not repeat polishing once the criteria are met.
 
 Deliver links to the finals, a preview when possible, the copy and the real limitations. Distinguish ready for review from authorized for publication.
+
+Before exporting a launch post or video cover, name the original observation, demonstration or evidence. Replace interchangeable titles and flag third-party material without a clear contribution. For search-led work, map a real query to one page, check intent, missing answers and technical barriers separately, then compare clicks and impressions over comparable periods. For video, compare retention at the reveal, click-through and attributed subscribers only when available. Use the result to choose one follow-up experiment.
 
 ## Measure and improve the method
 

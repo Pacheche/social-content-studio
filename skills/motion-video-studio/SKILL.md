@@ -2,7 +2,7 @@
 name: motion-video-studio
 description: Use when the user wants a video made from code for social media or a website (reels, launch films, ads, explainers, UI animations, kinetic typography, data stories, logo reveals, captions or 3D shots), a reference-led reconstruction, an editable video template or work in OpenMotion. Covers Motion.md, story, spec, motion craft, sound, variants, rendering and frame-by-frame review with Remotion, HyperFrames, OpenMotion, HTML/canvas or three.js. For cutting existing footage use footage-edit-studio. For static posts use social-content-studio.
 metadata:
-  version: "2.22.0"
+  version: "2.23.0"
 ---
 
 # Motion Video Studio
@@ -34,6 +34,8 @@ Paths are relative to this skill's folder. Load references on demand.
 | Checks, review, render settings, platform specs, variants | `references/review-and-delivery.md` |
 
 Writing copy, captions or a post to go with the video: if `social-content-studio` is installed, use its strategy and voice references. Cutting existing footage or long videos into clips: use `footage-edit-studio`. Generated images, clips, voice-over or music to use as layers: `generative-media-studio`. An animated GIF or sticker from a render: the GIF and sticker recipes in `social-content-studio`'s formats reference.
+
+For a product launch from code, a URL or a recording, use [product launch](references/product-launch.md) for the storyboard, optional music analysis and share copy.
 
 ## Workflow
 
