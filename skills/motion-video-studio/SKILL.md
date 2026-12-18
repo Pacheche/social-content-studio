@@ -2,7 +2,7 @@
 name: motion-video-studio
 description: Use when the user wants a video made from code for social media or a website (reels, launch films, ads, explainers, UI animations, kinetic typography, data stories, logo reveals, captions or 3D shots), a reference-led reconstruction, an editable video template or work in OpenMotion. Covers Motion.md, story, spec, motion craft, sound, variants, rendering and frame-by-frame review with Remotion, HyperFrames, OpenMotion, HTML/canvas or three.js. For cutting existing footage use footage-edit-studio. For static posts use social-content-studio.
 metadata:
-  version: "2.24.0"
+  version: "2.25.0"
 ---
 
 # Motion Video Studio
@@ -38,6 +38,8 @@ Writing copy, captions or a post to go with the video: if `social-content-studio
 For a product launch from code, a URL or a recording, use [product launch](references/product-launch.md) for the storyboard, optional music analysis and share copy.
 
 ## Workflow
+
+Choose [HyperFrames](https://github.com/heygen-com/hyperframes) for timed HTML, [Manim](https://github.com/ManimCommunity/manim) for mathematical diagrams or [Three.js](https://github.com/mrdoob/three.js) for camera depth. Sample the same frame twice to check deterministic motion. Keep [Blender MCP](https://github.com/ahujasid/mcp-for-blender) opt-in only.
 
 For construction reveals, paper collage, stick figures or illustrated explainers, use [reel direction and assembly](references/reel-direction.md) for shot design, engine selection and frame-accurate silent cuts.
 

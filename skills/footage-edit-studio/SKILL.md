@@ -2,7 +2,7 @@
 name: footage-edit-studio
 description: Use when the user has existing footage to edit for social media or YouTube (interviews, podcasts, vlogs, tutorials, talking heads, screen recordings, product demos, live streams and their recordings, video and audio podcasts) and wants a rough cut, silences and filler words removed, retakes cleaned, jump cuts smoothed, b-roll placed, captions, music and ducking, loudness fixed, vertical 9:16 reframing, or a long video cut into short clips. Works with FFmpeg and local transcription; optional DaVinci Resolve. Not for animations made from code (use motion-video-studio).
 metadata:
-  version: "2.24.0"
+  version: "2.25.0"
 ---
 
 # Footage Edit Studio
@@ -36,6 +36,8 @@ For presenter-led edits, montage, multicam, bilingual captions or inserts, consu
 Animated titles, lower thirds or overlays built in code: `motion-video-studio`. Post copy and captions for the post itself: `social-content-studio`. Generated b-roll, voice-over, dubbing, music or audio cleanup with AI models: `generative-media-studio`.
 
 ## Workflow
+
+For ordered excerpts with source audio use [the cut guide](references/ordered-cuts.md). Decide whether keyframe snapping or re-encoding is acceptable before cutting.
 
 For fast collage, lock narration first. Listen across every proposed silence cut, preserve consonants and breaths, then export cumulative beat ends in seconds. Change the image within 2.5 seconds even when the sentence continues. Keep the voice master separate.
 

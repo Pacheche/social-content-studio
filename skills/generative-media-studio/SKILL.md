@@ -2,7 +2,7 @@
 name: generative-media-studio
 description: "Use when content needs media generated or edited by AI models: images (photoreal, illustration, product shots, text graphics, logos and vectors, consistent characters), image editing (instruction edits, inpainting, background removal, upscaling, relighting), video clips (text or image to video, multi-shot sequences, restyle, extend, upscale, frame interpolation), talking avatars and lip-sync, dubbing, voice-over and voice cloning, music, sound effects, stem separation, audio cleanup, transcription, or two-voice podcasts. Works through any route (vendor APIs, aggregators (fal, Replicate, OpenRouter), Hugging Face Inference Providers and Spaces, ComfyUI, or local open models), with cost control, licence and consent checks, and provenance. Pairs with social-content-studio, motion-video-studio and footage-edit-studio."
 metadata:
-  version: "2.24.0"
+  version: "2.25.0"
 ---
 
 # Generative Media Studio
@@ -32,6 +32,8 @@ When using an existing OpenMotion connection, follow the Media entry and provide
 Where the asset goes next: static posts and carousels in `social-content-studio`; code-made films (generated clips as layers, voice-over, music) in `motion-video-studio`; edits of real footage (dubbing, cleanup, b-roll) in `footage-edit-studio`.
 
 ## Workflow
+
+For local effects, inspect [ComfyUI](https://github.com/Comfy-Org/ComfyUI) nodes and weights before loading [Wan2.2](https://github.com/Wan-Video/Wan2.2). Check VRAM, each download and license first. For authorized narration compare pronunciation in [Fish Speech](https://github.com/fishaudio/fish-speech) and delivery in [Chatterbox](https://github.com/resemble-ai/chatterbox) on one approved line. Require explicit speaker consent for voice replication. For [AudioCraft](https://github.com/facebookresearch/audiocraft) check weight and commercial rights separately before generating music or effects. Fall back to licensed recordings when blocked.
 
 For a construction reveal, approve the finished image first. Work backward through finishes, shell, foundation and bare site. Lock lens, horizon, light and fixed landmarks. Compare overlays before generating each adjacent forward transition. Label simulated progress and hand off four silent clips in chronological order.
 
