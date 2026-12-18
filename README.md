@@ -87,6 +87,10 @@ Study this reference video and build a reusable branded motion template
 - **Any model, any route, with the bill in view.** The generative skill picks the model by need (cheap, best, local, free), reads live ids and prices before spending, asks before paid runs, and logs every asset with its licence.
 - **Your brand stays yours.** Brand rules live in a profile next to your project, not inside the shared skills.
 
+## Vertical reels
+
+[Plan construction reveals, paper collage and stick figure explainers](skills/motion-video-studio/references/reel-direction.md). Assemble approved video clips into a silent 1080×1920 cut with local FFmpeg.
+
 ## OpenMotion
 
 The [OpenMotion integration](skills/motion-video-studio/references/openmotion.md) adds reference reconstruction, editable template workflows, 104 recipes and 302 motion specifications. The local OpenMotion runtime is optional.

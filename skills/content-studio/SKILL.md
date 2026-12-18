@@ -2,7 +2,7 @@
 name: content-studio
 description: "Use for any content creation request when it is not obvious which skill applies, or when one idea must become several formats: posts, carousels, stories, thumbnails, memes, GIFs, LinkedIn documents, slides, threads, long posts, newsletters, reels, launch videos, explainers, animations, edited footage, clips, podcasts, screen recordings, live streams, AI images, AI video, voice, music. Routes each part to social-content-studio, motion-video-studio, footage-edit-studio or generative-media-studio, and plans a campaign across formats from one story."
 metadata:
-  version: "2.23.0"
+  version: "2.24.0"
 ---
 
 # Content Studio
@@ -58,6 +58,8 @@ For a scripted 3D or audio-led sequence, start with `motion-video-studio/referen
 For a launch video from a repository, URL or demo, route to `motion-video-studio/references/product-launch.md`. Confirm one visible result and the source for each claim.
 
 ## One idea, many formats
+
+For construction reveals, generate locked stages with generative-media-studio, then assemble in motion-video-studio. Send paper collage and articulated stick figures directly to motion-video-studio. Route recorded speech cleanup to footage-edit-studio first.
 
 For multiple destinations use `social-content-studio/references/channel-variants.md` when installed. Define the opening, proof, action and preview check separately for each placement.
 

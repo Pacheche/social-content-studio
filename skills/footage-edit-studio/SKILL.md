@@ -2,7 +2,7 @@
 name: footage-edit-studio
 description: Use when the user has existing footage to edit for social media or YouTube (interviews, podcasts, vlogs, tutorials, talking heads, screen recordings, product demos, live streams and their recordings, video and audio podcasts) and wants a rough cut, silences and filler words removed, retakes cleaned, jump cuts smoothed, b-roll placed, captions, music and ducking, loudness fixed, vertical 9:16 reframing, or a long video cut into short clips. Works with FFmpeg and local transcription; optional DaVinci Resolve. Not for animations made from code (use motion-video-studio).
 metadata:
-  version: "2.23.0"
+  version: "2.24.0"
 ---
 
 # Footage Edit Studio
@@ -36,6 +36,8 @@ For presenter-led edits, montage, multicam, bilingual captions or inserts, consu
 Animated titles, lower thirds or overlays built in code: `motion-video-studio`. Post copy and captions for the post itself: `social-content-studio`. Generated b-roll, voice-over, dubbing, music or audio cleanup with AI models: `generative-media-studio`.
 
 ## Workflow
+
+For fast collage, lock narration first. Listen across every proposed silence cut, preserve consonants and breaths, then export cumulative beat ends in seconds. Change the image within 2.5 seconds even when the sentence continues. Keep the voice master separate.
 
 1. **Guided intake (never guess on a thin prompt).** If the user already attached video files, transcribe them first so answers that are already in the footage are not asked again. When key choices are missing, pause and ask **at most 4 plain-language questions with numbered choices and one (Recommended) option** covering: what material exists (full talking-head takes, only a camera hook with the rest built as narration/motion in `motion-video-studio`, raw screen recording, or a finished video to diagnose), the target format (**Yap** talking-head with word-timed text/screenshots/logos popping up around the face without covering it, **Screen + face tutorial**, **Long-to-short clips**, or **POV/meme**), platform and length, and music/CTA. Recompose natively per platform instead of padding with blurry bars unless requested. Skip waiting only if the user gave a complete brief or explicitly said "just decide and edit it".
 2. **Inventory.** Never touch the originals: work on copies, write outputs to a project folder. Probe every file (`seeing-footage.md`): duration, fps (and variable frame rate), color (HDR or log), audio sample rate, rotation, drift between cameras. State what was analyzed before editing ("38 of 40 clips analyzed, 2 unreadable").

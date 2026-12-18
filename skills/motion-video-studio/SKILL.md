@@ -2,7 +2,7 @@
 name: motion-video-studio
 description: Use when the user wants a video made from code for social media or a website (reels, launch films, ads, explainers, UI animations, kinetic typography, data stories, logo reveals, captions or 3D shots), a reference-led reconstruction, an editable video template or work in OpenMotion. Covers Motion.md, story, spec, motion craft, sound, variants, rendering and frame-by-frame review with Remotion, HyperFrames, OpenMotion, HTML/canvas or three.js. For cutting existing footage use footage-edit-studio. For static posts use social-content-studio.
 metadata:
-  version: "2.23.0"
+  version: "2.24.0"
 ---
 
 # Motion Video Studio
@@ -38,6 +38,8 @@ Writing copy, captions or a post to go with the video: if `social-content-studio
 For a product launch from code, a URL or a recording, use [product launch](references/product-launch.md) for the storyboard, optional music analysis and share copy.
 
 ## Workflow
+
+For construction reveals, paper collage, stick figures or illustrated explainers, use [reel direction and assembly](references/reel-direction.md) for shot design, engine selection and frame-accurate silent cuts.
 
 1. **Guided brief (never guess on a thin prompt).** Get what the video must make someone understand or do, where it plays (Reels/Shorts/TikTok, feed muted, landing loop, launch with sound), length, formats, the real assets (product, screenshots, logo, fonts, brand tokens, music) and approved claims. Read the project first. Whenever key details are missing or the prompt is vague ("make a video showing X"), stop and ask **at most 4 plain-language questions with numbered choices and one (Recommended) option** so even non-technical users get a personalized, engaging film:
    - Propose **3 to 4 distinct approaches** across format and methodology (e.g., kinetic UI demo in Remotion/HyperFrames, narrated reel synced to voice timestamps, mascot/carrier launch film, headless 3D/Blender hero, or reusable template) and recommend one.
