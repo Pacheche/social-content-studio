@@ -67,6 +67,17 @@ For Ken Burns zooms up to 1.2x, keep centered crop coordinates as floats and res
 - Match its color to the surrounding take. Mute silent b-roll (or reset its gain after normalization, or room noise jumps up); dip b-roll with its own ambient sound by about 8 dB under the voice.
 - Stock b-roll chosen by keyword is often off-topic: look at it before using it.
 
+## Presenter plus demonstration panel
+
+For tips and lists told to camera, reserve a fixed area for the evidence:
+
+- Split the vertical frame once (roughly the top two fifths for the panel, the face below) and keep it. A panel over the chest also works when hands and captions stay clear. Go full screen only for a demo too small to read.
+- Change the panel on the spoken noun. Show the action and its result, not an icon that repeats the label. Clear it before the next idea so old evidence does not illustrate a new claim.
+- For an accumulating list, reserve all the rows from the start, highlight the current item and mute the earlier ones. Never let the list grow over the face.
+- One moving layer at a time: when the panel animates, hold the zoom and keep captions simple.
+- For a two-role exchange with one performer, give each role its own framing, side, light or prop. Keep eyelines opposed and trim the pause before each reply.
+- When filming a monitor, use the camera for context and a direct capture for anything people must read. Blur accounts, notifications, customers and keys in both.
+
 ## Split edits and rhythm
 
 - Use J-cuts (sound of the next shot first) and L-cuts (sound of this shot carries over) of 3 frames or more in dialogue; a dialogue sequence with eight or more joins and no split edit plays mechanical.

@@ -40,6 +40,7 @@ For Katana, supply an authorized catalogue reference or a direct video-file link
 - Read the price on the provider's page at call time. Sellers of the same model can differ by 2-3x.
 - Print the estimate before running, ask before the first paid call in a session, and stop at the user's budget. Track spend with `scripts/media_ledger.py` (`total` shows spend by day and by tool).
 - When paid jobs run in parallel, reserve each job's estimated cost against the approved cap before submitting it. Replace the estimate with the confirmed charge. Keep the reservation for a timed-out job until the provider confirms its status. Original guidance inspired by [OpenMontage (AGPL-3.0)](https://github.com/OpenMontageInc/OpenMontage/blob/ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745/LICENSE).
+- Prefer a hard cap set at the provider over an alert, which does not stop spending. Use a separate restricted key per project and a fixed retry limit in every batch script. If the provider offers no cap, prepay a small balance or agree on a way to stop the run.
 - Draft at the lowest tier and resolution; render finals only for approved items. Cache results and never regenerate without changing the prompt, seed or reference.
 - Free tiers often add watermarks, queues or non-commercial terms; say so before using them for a deliverable.
 - A free trial that asks for a card may renew as a paid plan: that decision is the user's.

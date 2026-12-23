@@ -23,6 +23,7 @@ Count graphemes, not bytes: `Intl.Segmenter` in JavaScript, or `twitter-text` fo
 - **LinkedIn:** paragraphs of one or two lines, one story or one framework per post, a specific question at the end. No "humbled to announce".
 - **Threads and Bluesky:** short, conversational, led by a question.
 - **Blog and SEO:** answer the question in the first 100 words; one H2 per sub-question; tables and lists; original data and examples; author byline.
+- **Search map before drafting:** gather queries from Search Console, a keyword planner or customer questions, with country and date; group them by intent and give each intent one page. Improve the existing page before publishing a second one that competes with it.
 - **Newsletter:** subject line about 50 characters or fewer (phones cut at about 35-40), preheader 40-90, one call to action, one column, the same send day each week.
 - Never paste the same text everywhere: rewrite for each platform's limit, fold and culture.
 

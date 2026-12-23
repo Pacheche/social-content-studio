@@ -29,6 +29,10 @@ A hook is a mechanism, not a stock phrase. Choose it according to the piece's go
 | Anaphora or repetition with a twist | The content is a list whose last item changes the meaning |
 | Own mistake with an applicable lesson | The evidence bank has a concrete case |
 | Thesis with real contrast | There is a defensible position, not a false binary |
+| Provocation resolved at once | The second line narrows the claim to what is true ("the worst model... for reading files") and the piece ends on the useful version |
+| Instruction to a tool | Each spoken request ("Claude, don't let my app...") is a tip the viewer can apply, and the result is shown |
+| Attacker or difficult user | "What if I change the ID?" turns an abstract rule into a visible consequence; show the fix, not a working exploit |
+| Two roles, one performer | The questions a beginner would face can be answered in a short exchange |
 | First-person scene of someone else | There is an authorized case with protected data |
 
 Avoid: invented urgency, reveals without content, hooks the body does not deliver and formulas repeated piece after piece. Two hooks with different mechanisms are enough when there is an editorial doubt.
@@ -39,6 +43,10 @@ Checkable cover and hook rules for carousels and covers:
 - Promise a specific benefit and deliver the first useful thing early, not behind intro slides. Rewrite a topic title as a concrete benefit only if the piece delivers it ("Automation mistakes" becomes "Three checks to avoid duplicated orders").
 - Hook families as a vocabulary: curiosity, contrast, proof, fear, aspiration. Fear and clickbait are trust risks; use them knowingly.
 - A 3-second read of the cover is a heuristic, not a measurement, and says nothing about how a platform scores slides.
+
+A piece about persuasion tricks must say who they harm and offer the honest version. Do not hand viewers a prompt for decoy plans, invented popularity or hidden prices.
+
+Check the promise against the piece before export. Count the items: a cover that says 20 over a list of 19, or a voice that says five over six cards, is a visible error. Read voice, captions and on-screen labels together for different numbers, names or claims. A rule stated in the piece must hold in its own example. Fear hooks (fines, hacks, bills) need a primary source for each figure and its scope, such as the country and who it applies to; without one, state the risk and drop the number.
 
 For video, build the first 3 seconds from three parts that do not repeat each other: a visual hook (unexpected motion or a state change), a spoken hook line, and an on-screen text that reframes the spoken line instead of echoing it. Seconds 3 to 15 are a bridge that carries the curiosity into the actual pitch; when you swap the hook, rewrite the bridge to match.
 

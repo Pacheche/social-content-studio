@@ -34,6 +34,27 @@ Other useful pieces, only when the film needs them: Motion Canvas (code-first an
 - Launch film: say what it is within 3 s ("[Product] is a [category] for [audience]" or "[Product] turns [input] into [output]"), then 3-5 capability beats with one concrete verb each, then the product name with one direct action (URL, repo or install command).
 - Release update film: product name and version by 3 s, one beat per change shown as a real UI moment, then an end card.
 
+### Paired comparison (without / with)
+
+- Show both versions at once with the same geometry, content, color and input. Change one variable and label it. If the improved side also gets better copy or lighting, the comparison proves nothing.
+- One example per beat: name it, act it on both sides, repeat the gesture once, move on. Allow 5-6 s per example with narration. Keep a counter ("03 / 11") when the number was promised.
+- Close with a fast recap of the same examples and one line stating what stayed identical, then hold the index long enough to save.
+
+### Counted checklist
+
+- Give every item its own demonstration of the consequence, not an icon: the cart going negative says more than "validate quantities". Narrated items run 2-3 s; items that need reading get longer.
+- Let finished items collect into a compact index so a late viewer can catch up. A running meter (a bill that falls, a score that drains) can carry the thread; label invented figures as an example on screen.
+- A full list shown at once with no voice only works as a screenshot. Hold it for the reading time or make it a carousel.
+- Group a long list by theme. Past about 12 items, consider a series.
+
+### Cost or system explainer
+
+- Give each option one object and one color for the whole piece. Expressions or small characters can carry the reaction, while the mechanism stays accurate.
+- Turn the invisible variable into something that moves: a meter for downloads, a bar for quota, lights for a server that sleeps. Tie its speed to the figures in the script.
+- Compare the same usage, period and unit. Keep both bars on one scale and print the assumption ("1 TB a month, no cache"). Date the price and keep its source.
+- Include the case where the other option wins, then end with a rule for choosing.
+- Mark recreated interfaces, sample invoices and invented businesses as examples for as long as they are visible.
+
 ### Native conversation ad (iMessage, Notes, chat UI)
 
 - 8-14 bubbles, 0.6-1.2 s between sends. Typing animates at 12-15 characters per second with about 30% random jitter, from a seeded generator.
