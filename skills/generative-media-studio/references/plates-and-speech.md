@@ -8,6 +8,20 @@ Request a shot ID, approved keyframe, framing guides, duration and clean space f
 
 Save editable workflow and API graph separately, record model hashes, node versions, seed, sampler, steps and dimensions. Queue one test, match its job ID to its output and check edges, temporal continuity and crop safety. Reuse the approved plate across layouts where possible. Deliver clean media and add exact text in composition. If nodes or rights are unavailable, substitute cleared art.
 
+## First realistic clip with Wan 2.2
+
+For type, charts and interface motion use `motion-video-studio` instead: it needs no GPU. Use this for people, places and objects.
+
+1. **Inventory, generate nothing.** Report GPU and VRAM, free disk, whether ComfyUI is running, installed video models and custom nodes. Upstream lists TI2V-5B (text or image to video, 1280×704 at 24 fps) at 24 GB of VRAM with offloading, and the larger A14B models at 80 GB. Quantized builds may fit less; treat their speed and quality as unknown until measured.
+2. **List what is missing** with source, size, licence and destination folder, and wait for a yes before downloading.
+3. **State the shot** before queueing: subject, one action, camera, light, 5 seconds or less. Wait for approval.
+4. **Run one short shot** at the lowest useful size. Record minutes per second of video and peak VRAM, then multiply by the full shot list, counting about three tries per approved shot. If that does not fit the deadline, go hosted or change the format.
+5. **Review** continuity at the first, middle and last frames, hands, faces and any lettering. Add real text in the edit. Label realistic synthetic people.
+
+"No credits" is not free: say what the hardware, electricity and waiting cost.
+
+An agent can drive ComfyUI through the official [comfy-mcp](https://github.com/Comfy-Org/comfy-mcp) (beta; AGPL-3.0 or commercial), when the user wants it installed. It targets the local server by default, but its `partner_generate` tool and partner nodes run hosted models that spend credits: keep them behind the paid-call approval.
+
 ## Narration with [CosyVoice](https://github.com/QwenAudio/CosyVoice)
 
 Choose a checkpoint with documented support for the target language and mode. Verify weights and voice rights separately. Prefer a licensed preset. A reference voice needs explicit consent covering this use and an authorized sample with accurate transcript. Keep reference audio out of shared project exports.

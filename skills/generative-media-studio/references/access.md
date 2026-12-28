@@ -24,6 +24,7 @@ Any route works as long as it is authorized, affordable and returns the asset wi
 | Hugging Face Inference Providers | A model page lists providers (fal, Replicate, Together, WaveSpeed and others) | `huggingface_hub.InferenceClient(provider=...)` with `HF_TOKEN`; billing goes through the provider or HF |
 | Hugging Face Spaces | Free demos, tests, one-off assets | `from gradio_client import Client; c = Client("owner/space"); c.view_api()` first, then `c.predict(..., api_name=...)`. Queues and ZeroGPU quotas apply; pass `hf_token` for more quota. Spaces change or vanish. Never upload private material to a public Space |
 | ComfyUI (local or remote) | Open models, complex graphs (edit + LoRA + upscale), batch work | Export the workflow with "Save (API format)", then POST it to `/prompt` and read results from `/history/<id>`; set seeds and file names in the JSON |
+| Google Colab | A heavy render the local machine cannot hold | GPU type, session length and compute units depend on plan and availability, so confirm them in the account before estimating. Sessions end without warning: save each finished shot or frame range to durable storage and make the job resumable. Same privacy rule as any cloud. The official [colab-mcp](https://github.com/googlecolab/colab-mcp) lets an agent drive a notebook |
 | Local Python (diffusers, faster-whisper, chatterbox-tts, audio-separator) | Open models with a commercial licence, private material, no budget | Pin versions; check VRAM; Linux-first repos may need WSL on Windows |
 
 ## Higgsfield access

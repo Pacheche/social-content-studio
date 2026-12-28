@@ -47,6 +47,13 @@ Other useful pieces, only when the film needs them: Motion Canvas (code-first an
 - A full list shown at once with no voice only works as a screenshot. Hold it for the reading time or make it a carousel.
 - Group a long list by theme. Past about 12 items, consider a series.
 
+### Specimen sheet (many small variants in one frame)
+
+- One silent grid of 6 to 36 labelled variants of the same thing (loaders, counters, tab bars), on one background, one accent and one cell size. It works because people save it, so the end frame must be useful as a still.
+- Give each cell its own short loop, but light up one cell or row at a time in reading order. Thirty cells moving at full strength give the eye nowhere to land.
+- Every variant acts on the same sample content so only the treatment differs. Check that the smallest label reads on a phone; past about 16 cells in 9:16, split into parts.
+- 12 to 25 s, with every loop closing on the final frame.
+
 ### Cost or system explainer
 
 - Give each option one object and one color for the whole piece. Expressions or small characters can carry the reaction, while the mechanism stays accurate.
