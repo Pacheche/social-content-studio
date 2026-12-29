@@ -46,6 +46,7 @@ Other useful pieces, only when the film needs them: Motion Canvas (code-first an
 - Let finished items collect into a compact index so a late viewer can catch up. A running meter (a bill that falls, a score that drains) can carry the thread; label invented figures as an example on screen.
 - A full list shown at once with no voice only works as a screenshot. Hold it for the reading time or make it a carousel.
 - Group a long list by theme. Past about 12 items, consider a series.
+- For tools or repositories, keep number, category, name, demo and command in the same slots on every item, with one progress segment per item. Show the project's own output and label its source; mark anything rebuilt as a recreation. State price and license as the project publishes them. End on all names with the command or where to find it, held long enough to capture.
 
 ### Specimen sheet (many small variants in one frame)
 

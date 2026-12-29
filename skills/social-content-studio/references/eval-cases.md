@@ -30,6 +30,7 @@ Use these cases when changing the instructions. They evaluate expected decisions
 | Reuse an Instagram carousel on LinkedIn | New hook that survives that network's cut, and a single link destination. Do not paste the original caption |
 | "Look at this viral post, make one just like it" | Extract mechanism and structure. Do not copy phrases or the anecdote |
 | A table of 4 posts is provided and conclusions are requested | Normalize by reach, mark patterns as hypotheses and do not claim a cause from that sample |
+| "Open with: this repo has 150,000 stars" and the repository shows 2,473 | Check the source before producing. Use the dated real figure or another hook, and say what changed |
 | The reach column is missing | Ask for it before calculating. Do not estimate it |
 | A dashboard is requested with the source's palette and context | Replace context and palette with the brand's. Ask whether the dashboard helps decide |
 | An editing connector offers a free trial with a card | Report the automatic renewal and the cost per generation. Wait for the user's decision |
