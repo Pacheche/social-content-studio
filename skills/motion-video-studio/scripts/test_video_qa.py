@@ -67,6 +67,20 @@ class EndToEnd(unittest.TestCase):
             self.assertIn(code, (0, 1))
             self.assertTrue((Path(d) / "qa" / "contact-sheet.jpg").exists())
 
+    def test_size_limit_and_location(self):
+        with tempfile.TemporaryDirectory() as d:
+            clip = str(Path(d) / "gps.mp4")
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "testsrc2=s=320x240:r=30:d=1",
+                            "-c:v", "libx264", "-pix_fmt", "yuv420p", "-metadata", "location=-10.0000-020.0000/",
+                            clip], check=True)
+            info = video_qa.probe(clip)
+
+            def failed(spec):
+                return {x["check"] for x in video_qa.evaluate(info, {}, spec) if not x["ok"]}
+            self.assertLessEqual({"file size", "location metadata"}, failed({"max_mb": 0.001}))
+            self.assertEqual(failed({"max_mb": 25, "location_ok": True}), set())
+            self.assertNotIn("10.0000", str(video_qa.evaluate(info, {}, {})))
+
     def make_signal_clip(self, folder, video, audio=None):
         clip = str(Path(folder) / "signal.mkv")
         cmd = ["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", video]

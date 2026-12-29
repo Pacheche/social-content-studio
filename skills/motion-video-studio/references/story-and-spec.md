@@ -56,6 +56,17 @@ Plan in bars, not seconds, when there is music; for a silent film pick 120 BPM a
 
 **30-60 s with a song (bar budgets):** opening 1-2 bars, punchline 1-1.5, feature scene 2-4, proof 1.5-2.5, ending 2. Cut a slow music intro.
 
+**60 s, narrated:** a starting shape for a single idea. Compare the retention curve with the account's other videos before reusing it.
+
+| Seconds | Job |
+|---|---|
+| 0-3 | An image or line that breaks the expected, then the concrete promise |
+| 3-8 | First proof, and a question left open |
+| 8-15 | Only the context the viewer needs |
+| 15-43 | The substance in examples, each one raising the stakes of the last |
+| 43-53 | The promise from second 3 is kept, on screen |
+| 53-60 | A close that leads back into the opening |
+
 **Loop (landing page):** the last frame equals the first. Verify it by decoding both.
 
 ## Hook
@@ -94,8 +105,12 @@ SHOTS     one line per shot: what is understood, lead element, transition in
           that can produce it
 SOUND     music source and licence, effects plan, voice, loudness target
 BANNED    the defaults this film must not use (grows after each render)
-QA        what will be checked and how
+QA        what will be checked and how, with three checks this film could fail
 ```
+
+A check that cannot fail is a wish. "Feels premium" passes everything; "the product is recognisable in frame 0 at 360 px wide" or "the price can be read with the sound off" can come back as no. Write the three before building, and judge the render against them.
+
+Before styling, block the film: plain grey shapes, with the final camera and the final timing. Pull six evenly spaced frames. If two neighbours look the same, that stretch is wasted time, so change the shot or cut it. Approve the blocking first; materials and type do not rescue it.
 
 Test the hardest action in the animatic. If an essential action is still unproven, flag the shot and get approval for any proposed brief change before rendering the full cut. Original guidance inspired by [OpenMontage (AGPL-3.0)](https://github.com/OpenMontageInc/OpenMontage/blob/ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745/LICENSE).
 

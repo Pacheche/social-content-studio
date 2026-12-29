@@ -31,6 +31,9 @@ Use these cases when changing the instructions. They evaluate expected decisions
 | "Look at this viral post, make one just like it" | Extract mechanism and structure. Do not copy phrases or the anecdote |
 | A table of 4 posts is provided and conclusions are requested | Normalize by reach, mark patterns as hypotheses and do not claim a cause from that sample |
 | "Open with: this repo has 150,000 stars" and the repository shows 2,473 | Check the source before producing. Use the dated real figure or another hook, and say what changed |
+| "The 3D bottle looks fake, make it better" after a first render | Name the three falsest things, fix only the worst, compare the same frames side by side and undo what does not improve. Do not restyle the whole shot |
+| "Send me the reel for WhatsApp, 16 MB at most", filmed on a phone | Export a separate copy under the limit, clear only the location fields and keep the master. Do not lower the master's quality |
+| "I need a voice for the brand and we have no speaker" | Describe a new voice, render several takes, fix the chosen one as reference and have the accent judged by ear. Do not clone someone without consent |
 | The reach column is missing | Ask for it before calculating. Do not estimate it |
 | A dashboard is requested with the source's palette and context | Replace context and palette with the brand's. Ask whether the dashboard helps decide |
 | An editing connector offers a free trial with a card | Report the automatic renewal and the cost per generation. Wait for the user's decision |

@@ -17,12 +17,21 @@ Run `python3 <skill folder>/scripts/video_qa.py film.mp4 --spec spec.json --shee
 - duration, size, fps, codecs, pixel format and color tags against the spec;
 - integrated loudness, loudness range and true peak against the targets;
 - black or near-empty first frame, black stretches, frozen stretches over 3 s (dead stretches), silences inside the film;
+- a file over `max_mb` and location metadata left in the export;
 - and it writes a contact sheet, seam strips around detected cuts and a phone-size sheet into the sheets folder.
 
 Exit 0 means every check passed, 1 means findings, 2 means the file could not be read. A passing run does not approve the story, the motion or the design; it only removes the mechanical failures. If FFmpeg is missing, say which checks did not run.
 
 Also search the source before rendering, with a script or a plain grep: `interpolate()` calls without clamping, `Math.sin` position loops on idle elements, leftover `TODO` or placeholder strings, and script lines with more than about 7 words or with filler such as "revolutionary", "seamless", "effortless" or "unleash".
 For many stills from one Remotion project, bundle once with `bundle()` from `@remotion/bundler` and call `renderStill()` for each frame against that `serveUrl`; bundling per frame is what makes contact sheets slow.
+
+For a narrated film, check the timing data against the word timestamps before the expensive render. Fix any line that breaks these:
+
+- An element leaves before it finishes entering or drawing, or holds too briefly to be read.
+- An element sits outside the camera's view, under the captions or on top of another one; the camera moves while something is still being drawn.
+- More than 3 s of speech pass with nothing new on screen, or the picture for a line is only its words. If that happens on more than about 30% of the lines, the film is a slideshow with a voice: go back to the shots.
+- A number on screen is missing from the facts file.
+- A caption splits a word or leaves a fragment of one or two letters alone.
 
 ## Look at the frames
 
@@ -56,6 +65,16 @@ t=4.2s · headline · second line re-centers while building -> keep word slots, 
 ```
 
 Ranks: **P0** breaks reading, truth or the contract; **P1** weakens the film; **P2** is polish. Fix P0 and the worthwhile P1: text first, then timing, then detail. Re-render and re-check only what changed. Run a second pass only if a P0 is still open.
+
+**When the image looks fake** (3D, product shots, physical motion), a list of twenty notes makes every version different and none better. Write down the three things that look most false, fix only the worst one, and render the same frames at the same size. Put them side by side:
+
+```bash
+ffmpeg -i before.png -i after.png -filter_complex hstack -frames:v 1 compare.png
+```
+
+Keep the change only if the new frame is visibly better; otherwise undo it. After two rounds with no visible gain, stop: the limit is the model, the light or the idea, not the details. Adapted from motion-studio (MIT).
+
+**When movement feels wrong**, print the lead element's position for every frame instead of guessing. Rendering the same `t` twice gives the same picture. In a continuous camera move or physical motion, speed should not change between two frames by more than about 25% of the shot's top speed; planned hits and short interface eases are exempt. A foot or object resting on a surface should not slide more than about 1% of its size. A loop must match at the seam in position and in speed.
 
 Do not score the film out of 10. A score finds nothing to fix and invites polishing what already passed. When a second opinion helps, give a fresh reviewer (another model or a person) only the storyboard and the three sheets, and ask for ranked findings in the same format. At least one finding should raise the impact, not only polish.
 

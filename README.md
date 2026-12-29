@@ -115,7 +115,7 @@ Run `python skills/motion-video-studio/scripts/cue_sheet.py --fps 30 --whisperx 
 |---|---|---|
 | `skills/social-content-studio/scripts/audit_exports.py` | Python 3, Pillow | Exact file list, real decoding, dimensions, aspect ratio and hashes of PNG exports against a contract |
 | `skills/generative-media-studio/scripts/media_ledger.py` | Python 3 | Logs every generated asset (tool, model, prompt, cost, licence, consent), totals spend, enforces a budget, flags missing licences or changed files |
-| `skills/*/scripts/video_qa.py` | Python 3, FFmpeg | Duration, size, frame rate, pixel format and color tags against a spec; loudness and true peak; empty first frame, black, frozen and silent stretches, short audio dropouts and flash frames; contact, phone and seam sheets |
+| `skills/*/scripts/video_qa.py` | Python 3, FFmpeg | Duration, size, frame rate, pixel format and color tags against a spec; loudness and true peak; empty first frame, black, frozen and silent stretches, short audio dropouts and flash frames; file size limit and location metadata; contact, phone and seam sheets |
 | `skills/*/scripts/setup_deps.py` | Python 3 | Checks and installs each skill's tools with the system package manager and pip |
 
 Each QA script has its own tests (`python3 -I scripts/test_*.py` from the skill folder). A pass removes mechanical failures; it never approves the design.

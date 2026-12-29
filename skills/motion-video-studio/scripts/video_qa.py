@@ -9,7 +9,9 @@ spec.json (all keys optional):
    "lufs": -14, "lufs_tolerance": 1.0, "true_peak_max": -1.0,
    "max_freeze": 3.0, "silent_ok": false,
    "dropout_db": -80, "dropout_min": 0.02, "dropout_max": 0.2,
-   "dropout_context": 0.1, "flash_threshold": 0.05}
+   "dropout_context": 0.1, "flash_threshold": 0.05,
+   "max_mb": 25, "location_ok": false}
+max_mb is the destination's file limit, in MB of 1,000,000 bytes.
 Dropouts are bounded silences with non-silent context on both sides.
 Flash threshold is the luma jump against both neighbours as a fraction of 255;
 analysis uses 8-bit luma. Long silent stretches retain their separate check.
@@ -29,7 +31,7 @@ import sys
 from pathlib import Path
 
 DEFAULTS = {"lufs": -14.0, "lufs_tolerance": 1.0, "true_peak_max": -1.0, "max_freeze": 3.0,
-            "duration_tolerance": 0.05, "silent_ok": False,
+            "duration_tolerance": 0.05, "silent_ok": False, "location_ok": False,
             "dropout_db": -80, "dropout_min": 0.02, "dropout_max": 0.2,
             "dropout_context": 0.1, "flash_threshold": 0.05}
 
@@ -49,7 +51,10 @@ def probe(path: str) -> dict:
         raise RuntimeError("no video stream")
     num, _, den = (v.get("avg_frame_rate") or v.get("r_frame_rate") or "0/1").partition("/")
     fps = float(num) / float(den or 1) if float(den or 1) else 0.0
+    tags = [t for part in [data.get("format", {}), *data.get("streams", [])] for t in part.get("tags", {})]
     return {
+        "size": int(data.get("format", {}).get("size") or Path(path).stat().st_size),
+        "location_tags": sorted({t for t in tags if "location" in t.lower()}),
         "duration": float(data.get("format", {}).get("duration") or v.get("duration") or 0),
         "width": v.get("width"), "height": v.get("height"), "fps": round(fps, 3),
         "vcodec": v.get("codec_name"), "pix_fmt": v.get("pix_fmt"),
@@ -138,6 +143,11 @@ def evaluate(info: dict, an: dict, spec: dict) -> list[dict]:
     if "duration" in spec:
         add("duration", abs(info["duration"] - spec["duration"]) <= s["duration_tolerance"],
             f"{info['duration']:.3f}s (spec {spec['duration']}s)")
+    if "max_mb" in spec:
+        add("file size", info["size"] <= spec["max_mb"] * 1e6, f"{info['size'] / 1e6:.2f} MB (max {spec['max_mb']})")
+    # Tag names only: the report must not repeat the coordinates.
+    add("location metadata", s["location_ok"] or not info.get("location_tags"),
+        f"where it was filmed: {info.get('location_tags') or 'none'}")
     if info["vcodec"] == "h264":
         add("pixel format", info["pix_fmt"] == "yuv420p", f"{info['pix_fmt']} (social players expect yuv420p)")
     add("color tags", info["color_space"] in ("bt709", None) and info["color_primaries"] in ("bt709", None),
