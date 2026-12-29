@@ -50,7 +50,7 @@ Use cumulative seconds for collage (maximum 75 frames per shot) and stickman. Fo
 | [synfig/synfig](https://github.com/synfig/synfig) | Ethan | Interpolate vector cutouts between authored poses |
 | [MvRicciutelli/frameweaver](https://github.com/MvRicciutelli/frameweaver) | Ethan | Unavailable (GitHub 404). Use SAM for manual frame work pending a verified URL |
 | [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | Ethan | Probe duration, assemble silent cuts and inspect encoded streams |
-| [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | Pablo | Translate an abstract claim into a visual example and payoff |
+| [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) | Pablo | Translate an abstract claim into a visual example and payoff. Setup and limits in [engines](engines.md#explainer-video) |
 | [BubbleBrainBB/BB-Video](https://github.com/BubbleBrainBB/BB-Video) | Pablo | Plan voice, music and layout together before rendering |
 | [bangtutorial/bang-motion](https://github.com/bangtutorial/bang-motion) | Pablo | Prototype a single HTML opener with kinetic type |
 | [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | Pablo | Choose a chart animation that preserves scale and units |

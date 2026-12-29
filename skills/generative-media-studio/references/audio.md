@@ -1,6 +1,6 @@
 # Voice, music and sound
 
-Snapshot of 2026-11-04. Verified on primary pages: ElevenLabs API prices, Suno plans, and the Hugging Face cards of VibeVoice, Qwen3-TTS and Chatterbox. The rest comes from secondary sources: confirm before quoting a price or a licence.
+Snapshot of 2026-11-04. Verified on primary pages: ElevenLabs API prices, Suno plans, and the Hugging Face cards of VibeVoice, Qwen3-TTS and Chatterbox. The rest comes from secondary sources: confirm before quoting a price or a licence. ElevenLabs model names and limits were checked on 2026-12-29 in its [official skills](https://github.com/elevenlabs/skills) (MIT); read the matching one there before writing an API call. Most of that set is for building apps and voice agents, so it does not need installing.
 
 ## Text to speech and cloning
 
@@ -8,7 +8,7 @@ Snapshot of 2026-11-04. Verified on primary pages: ElevenLabs API prices, Suno p
 
 | Tool | Notes |
 |---|---|
-| ElevenLabs | Best overall quality and tooling (speech, effects, music, transcription, dubbing, voice isolation). v3 and v4 about $0.08 per 1,000 characters; Flash and Turbo about $0.04. Instant and professional cloning (professional needs verification). Large voice library: check each voice's rights |
+| ElevenLabs | Best overall quality and tooling (speech, effects, music, transcription, dubbing, voice isolation). v3 and v4 about $0.08 per 1,000 characters; Flash and Turbo about $0.04. Instant and professional cloning (professional needs verification). Large voice library: check each voice's rights. v4 ignores `style`, `speed` and SSML: direct it with audio tags and punctuation. The free plan cannot use library voices through the API |
 | OpenAI `gpt-4o-mini-tts` | Cheap (about $0.015 per minute), steerable by an instructions field (tone, accent); no reliable custom voices |
 | Google Cloud TTS and Gemini TTS | Good Spanish and Portuguese variants; Gemini TTS can render two named speakers in one call (podcasts) |
 | Azure Speech | Enterprise; custom neural voice is limited-access with a consent statement |
@@ -53,7 +53,7 @@ Snapshot of 2026-11-04. Verified on primary pages: ElevenLabs API prices, Suno p
 
 | Tool | Rights and access |
 |---|---|
-| ElevenLabs Music | Trained on licensed data; API about $0.15 per minute, up to 5 minutes per generation; commercial use from the Starter plan. The cleanest-rights option with an API |
+| ElevenLabs Music | Trained on licensed data; API about $0.15 per minute, up to 10 minutes per generation; pass `model_id: music_v2_5`, because the API still defaults to `music_v1`; commercial use from the Starter plan. The cleanest-rights option with an API |
 | Google Lyria 3 | Through the Gemini API and OpenRouter; about $0.04 per 30 s clip and $0.08 per song (secondary price); SynthID watermark |
 | Suno | Best songs with vocals; Pro ($8 a month, 20 downloads) and Premier ($24, 60 downloads) include commercial rights for tracks made while subscribed; the free plan has none. No public API (an invite-only partner program exists): use the web app manually; unofficial wrappers break its terms. Suno does not guarantee copyright in outputs |
 | Stable Audio 2.5 and 3.0 | API, plus open weights for some 3.0 models under Stability's community licence (check the threshold). Good for loops, instrumentals and effects |
@@ -65,7 +65,7 @@ Never prompt with "in the style of" a living artist, and never upload copyrighte
 
 ## Sound effects
 
-- ElevenLabs Sound Effects (about $0.12 per minute, royalty-free) for text-to-effect.
+- ElevenLabs Sound Effects (about $0.12 per minute, royalty-free) for text-to-effect, 0.5-30 s, with a `loop` option. Pass `model_id: eleven_text_to_sound_v3`; the API defaults to v2.
 - Stable Audio for foley, loops and effects.
 - MOSS-SoundEffect v2.0 (Apache 2.0, open weights, also an opt-in engine in VoiceStudio): text prompt in English or Chinese, 1-30 s, with a seed to reproduce a take.
 - Prefer a licensed recording when one fits; generate to fill a gap, and mark generated effects as such in the cue sheet (`motion-video-studio`'s sound reference).
@@ -76,7 +76,7 @@ Never prompt with "in the style of" a living artist, and never upload copyrighte
 
 - **Stems:** BS-RoFormer or Mel-Band RoFormer for vocals (through `python-audio-separator` or UVR5), then Demucs `htdemucs_ft` on the instrumental. The original Demucs repo is archived.
 - **Cleanup:** DeepFilterNet (fast noise suppression, CPU), Resemble Enhance (stronger restoration, GPU), ElevenLabs Voice Isolator. Adobe Podcast is a manual web tool.
-- **Transcription:** Whisper large-v3-turbo through faster-whisper or whisper.cpp is the safe local default for Spanish and Portuguese with word timestamps; Parakeet TDT 0.6B v3 is much faster for 25 European languages; ElevenLabs Scribe v2 (about $0.22 per hour) in the cloud with speaker separation and audio events.
+- **Transcription:** Whisper large-v3-turbo through faster-whisper or whisper.cpp is the safe local default for Spanish and Portuguese with word timestamps; Parakeet TDT 0.6B v3 is much faster for 25 European languages; ElevenLabs Scribe v3 (`scribe_v3`; Scribe v2 was about $0.22 per hour, confirm the v3 price) in the cloud with speaker separation, audio events and `keyterms` for names and brands.
 
 ## Podcasts from text
 
@@ -109,5 +109,5 @@ Transcribe (Whisper), translate (an LLM, reviewed by a speaker of the language),
 | Effects synced to video | | HunyuanVideo-Foley, MMAudio | Same | A Space |
 | Stems | Suno stems in plan | RoFormer plus Demucs | audio-separator | Same |
 | Denoise | Cleanvoice | Adobe Podcast (manual), ElevenLabs Isolator | DeepFilterNet, Resemble Enhance | Same |
-| Transcription | Scribe v2 | Scribe v2, Whisper large-v3 | faster-whisper turbo, Parakeet v3 | Same |
+| Transcription | Scribe v3 | Scribe v3, Whisper large-v3 | faster-whisper turbo, Parakeet v3 | Same |
 | Dubbing | ElevenLabs Dubbing v1 | ElevenLabs Dubbing v2 plus lip-sync | Whisper, LLM, Chatterbox, Demucs, LatentSync | |

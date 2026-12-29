@@ -18,6 +18,7 @@ Fixed thresholds fail: a noise-floor reading shifts by up to 19 dB depending on 
 - Set the gate at 60% of the way from trough to peak, clamped to -60 to -24 dB (on digital silence, peak − 24 dB).
 - Starting points when you cannot calibrate: -35 dBFS (-40 to -45 in a quiet room, -30 in a noisy one), minimum silence 0.6 s.
 - A gap is cuttable when the word gap is at least 0.25 s and at least 85% of it is below the gate.
+- For a quick pass on clean audio with no retakes or fillers, [auto-editor](https://github.com/WyattBlue/auto-editor) (Unlicense, one executable) can apply the gate: `auto-editor in.mp4 --edit audio:threshold=<gate>dB --margin 0.08s,0.12s -o out.mp4`. Always pass the calibrated gate: in a synthetic test with noise at -32 dB, its default cut nothing and higher gates swallowed quiet words. It cannot find fillers or retakes, so the transcript still decides those.
 - A silent stretch over 15 s in a tutorial is probably a screen demo, not dead air: check before removing it.
 
 ## Pauses and handles
@@ -90,7 +91,7 @@ Group camera setups using a 6x10 BGR background grid with the subject masked out
 
 - Keep the original order unless a new order was agreed; record the strategy and approval in the edit list.
 - Never cut on a guessed time. Never trim the payoff to fix a start: move the start.
-- Hand off to an editor when asked: export the timeline as FCP7 XML, EDL or OpenTimelineIO.
+- Hand off to an editor when asked: export the timeline as FCP7 XML, EDL or OpenTimelineIO (commands in `delivery.md`).
 
 ## End cards
 

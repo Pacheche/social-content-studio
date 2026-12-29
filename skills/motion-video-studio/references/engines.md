@@ -19,6 +19,7 @@ All three paths work the same way underneath: a real browser opens the compositi
 - **HyperFrames** (HTML + GSAP, Apache 2.0): the brand already lives in HTML/CSS (for example the static pipeline of `social-content-studio`), website capture, transparent overlays, no React or `node_modules`, a built-in checker. It breaks quietly when its contract is broken. Rules in `hyperframes.md`.
 - **Plain `seek(t)` renderer** (one HTML file, canvas, SVG or DOM): UI-morph films, kinetic type, abstract and generative pieces, anything where you want full control with no framework.
 - **three.js**: 3D inside any of the above.
+- **explainer-video** (Three.js and Canvas on a seekable stage, MIT): narrated explainers built around a physical object or a scale comparison, in 16:9 and 9:16 from one file. See [the section below](#explainer-video).
 - **Theatre.js** is optional for web or 3D scenes that need visual keyframe and curve editing. Tune the motion in Studio, export the project state as JSON and load it in Core with `getProject(id, { state })`. Set `sheet.sequence.position = t` for each frame, with `t` in seconds. Render the same frame again after seeking to other frames and check that the pixels match. [Theatre.js](https://github.com/theatre-js/theatre) last received a public update in 2024. Core is Apache-2.0 and Studio is AGPL-3.0.
 - **Static design that must animate**: a Figma frame or screenshot rebuilt as an exact HTML replica that acts out what it shows, captured deterministically with Playwright's fake clock and encoded with FFmpeg. The `design-to-motion` skill follows this method (MIT, Markdown only). For a website, animate only the visual sections and keep text as real HTML; for a showcase, export MP4 or GIF. It does not suit product interaction motion such as hover, menus or toasts.
 - **cinetic** (an agent skill for short launch films, landing loops and logo stings with Remotion or HyperFrames, MIT): a large technique list plus a linter and audits. Its own numbers put a film at roughly 95 minutes and 600k tokens, about three times the same job without it, so use it as a technique list for one short film, not as a default. Its docs target macOS and Linux; on Windows use WSL.
@@ -32,6 +33,23 @@ All three paths work the same way underneath: a real browser opens the compositi
 - **Real-ESRGAN** (`xinntao/Real-ESRGAN`, BSD-3-Clause): optional local upscaler for restoring low-resolution frames or assets before final compositing.
 - **OpenDesign** (`nexu-io/open-design`, Apache-2.0, local-first): optional collaborative AI design workspace for iterating motion, prototypes and feedback on one shared design system.
 - **Notable open patterns (check licences before reusing code):** *Huashu Motion* (MIT) adds a browser point-at-the-frame feedback loop (click one element/frame to change only that part) plus composed music for launch films; *OneTake* and *Anything2Explainer* (both **PolyForm Noncommercial**; do not use upstream code commercially without a licence) contribute two transferable patterns: a single continuous camera take where each beat grows out of the previous one with boundary-continuity checks, and a dark-canvas narrated explainer with a chapter progress bar and local TTS (e.g. Kokoro) in Remotion.
+
+## explainer-video
+
+[doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) (reviewed at `be559f9`) saves building a stage, a frame renderer, sound effects and a mix. It does not save directing: its styles are finished demo films, not templates with parameters, so a new film needs its own scene code. Borrow the runtime; do not reskin a demo or copy the look of a channel it imitates.
+
+1. Clone it outside the project (about 420 MB, or 19 MB with a sparse checkout of `core styles skills`) and run `npm ci --ignore-scripts`. It uses an installed Chrome, FFmpeg, and Python with NumPy, SciPy and Pillow. Point `EXPLAINER_PYTHON` at that Python. Tested on Windows.
+2. Write the film as one HTML page on `ExplainerStage`, with timing read from a cue file. Before calling `renderToStage`, set `st.w = st.width = W` and `st.h = st.height = H`: the stage does not define them at that commit, so 9:16 scenes would render on a 1920x1080 canvas. Draw titles after the 3D pass, or it covers them.
+3. **Voice: do not use the default for commercial work.** `build-film.mjs` narrates with `edge-tts`, which calls an online Microsoft Edge voice service without a published permission for commercial use, and has no Spanish preset. Use the user's own voice, a local model with a commercial licence (Kokoro, Chatterbox) or a paid API. Mix it with `mix_master.py --voice voice.wav --voice-offset 0 --events-json events.json --duration <s> --out mix.wav`, then `render-video.mjs film.html --aspect 9:16 --audio mix.wav --out raw.mp4`. The `openspeaker` narrator is a paid service.
+4. Convert the render. It comes out as full-range `yuvj420p` with BT.601 color:
+
+```bash
+ffmpeg -i raw.mp4 -vf "scale=in_range=full:in_color_matrix=bt601:out_range=tv:out_color_matrix=bt709,format=yuv420p,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709" -c:v libx264 -crf 18 -c:a copy -movflags +faststart final.mp4
+```
+
+5. Run `video_qa.py` and look at the frames. The repository's `readcheck.mjs` only samples a few instants of registered text: it passes titles hidden behind 3D and cropped objects, and can flag two lines that do not touch.
+
+For YouTube, a series that repeats one template under a synthetic voice can fall under the [inauthentic content policy](https://support.google.com/youtube/answer/1311392) and lose monetization. Give each film its own idea, script and visual device, and tell the user about this risk before planning a series.
 
 ## A plain seek(t) renderer
 

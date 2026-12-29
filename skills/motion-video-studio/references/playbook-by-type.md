@@ -10,7 +10,7 @@ Distilled from about 700 published prompts for code-made videos and their result
 | UI-morph film, app promo | One HTML file driven by `seek(t)` (DOM + SVG + canvas), closed-form springs, headless Chrome + FFmpeg | Pure-function frames, easy beat grid, sub-frame motion blur | Browser quirks (see `engines.md`) |
 | Kinetic typography, lyric video | Canvas or SVG with GSAP stagger; Remotion when captions dominate | Glyph-level control | Closed copy deck, a role per word |
 | Explainer, 2D concept | SVG + GSAP timeline, or canvas | Crisp diagrams, scrubbable | Simulate the real process instead of drawing a picture of it |
-| Explainer, physical object | three.js with an exploded view and labels | Part-by-part reveal | Drive everything from time; no `useFrame` clocks |
+| Explainer, physical object | three.js with an exploded view and labels; explainer-video when it is narrated and needs both 16:9 and 9:16 | Part-by-part reveal | Drive everything from time; no `useFrame` clocks. Voice and template limits of explainer-video in `engines.md` |
 | Abstract or music-driven motion | Canvas 2D, SVG + GSAP or GLSL; beat analysis with librosa | Particles, morphs, shader fields | Every sound maps to a visible movement |
 | 3D scene, logo or product hero | three.js; Blender pre-render for hero quality | PBR, camera choreography | One eased camera move per shot; heavy renders |
 | Data story | Canvas or SVG; Remotion for series with props | Direct control | Real data only; numbers end on true values |
